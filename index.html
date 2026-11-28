@@ -99,7 +99,9 @@
   <main id="konten">
 
     <!-- HERO -->
-    <section id="beranda" class="relative overflow-hidden bg-[#2b2623] bg-[url(images/hero-bg.png)] bg-cover bg-center text-white">
+    <section id="beranda" class="relative overflow-hidden bg-[#2b2623] text-white">
+      <!-- Layer background yang berganti sesuai produk -->
+      <div id="hero-bg" class="absolute inset-0 bg-cover bg-center transition-opacity duration-500 motion-reduce:transition-none" aria-hidden="true"></div>
       <div class="absolute inset-0 bg-gradient-to-r from-black/55 via-black/20 to-transparent" aria-hidden="true"></div>
 
       <div class="relative mx-auto grid max-w-[1560px] items-center gap-10 px-4 py-12 sm:px-6 lg:min-h-[760px] lg:grid-cols-[minmax(0,1fr)_17rem] lg:py-16">
@@ -347,38 +349,90 @@
   </a>
 
   <script>
-    // Data slide: nama produk dan gambar
-    const slides = [
-      { title: 'Tabungan Dahsyat',        img: 'images/tabungan-dahsyat.png' },
-      { title: 'Tabungan Motion Bonus',   img: 'images/tabungan-motion-bonus.png' },
-      { title: 'Kartu Kredit',            img: 'images/kartu-kredit.png' },
-      { title: 'Tabungan Pensiun Motion', img: 'images/tabungan-pensiun-motion.png' }
+    // Data produk. Tiap produk punya satu background hero dan satu atau lebih foto.
+    // Ganti path 'bg' sesuai nama file background Anda di folder images/.
+    const produk = [
+      {
+        title: 'Tabungan Dahsyat',
+        bg: 'images/bg-dasyat.png',
+        imgs: [
+          { src: 'images/fm-dasyat.holiday.png',   alt: 'Promo Tabungan Dahsyat foto 1' },
+          { src: 'images/fm-dasyat.cashback.webp', alt: 'Promo Tabungan Dahsyat foto 2' },
+          { src: 'images/fm-dasyat.holiday.png',   alt: 'Promo Tabungan Dahsyat foto 3' }
+        ]
+      },
+      {
+        title: 'Tabungan Motion Bonus',
+        bg: 'images/bg-motion.png',
+        imgs: [
+          { src: 'images/fm-motion.3milyar.png', alt: 'Promo Tabungan Motion Bonus foto 1' },
+          { src: 'images/fm-motion.bonus.png',   alt: 'Promo Tabungan Motion Bonus foto 2' },
+          { src: 'images/fm-motion.valas.png',   alt: 'Promo Tabungan Motion Bonus foto 3' }
+        ]
+      },
+      {
+        title: 'Kartu Kredit',
+        bg: 'images/bg-credit.card.png',
+        imgs: [
+          { src: 'images/fm-credit.card.350.000.png', alt: 'Kartu Kredit foto 1' },
+          { src: 'images/fm-credit.card.1.000.png',   alt: 'Promo Kartu Kredit foto 2' },
+          { src: 'images/fm-credit.card.350.000.png', alt: 'Promo Kartu Kredit foto 3' }
+        ]
+      },
+      {
+        title: 'Tabungan Pensiun Motion',
+        bg: 'images/bg-retirement.savings.webp',
+        imgs: [
+          { src: 'images/fm-retirement. savings.png', alt: 'Tabungan Pensiun Motion' },
+          { src: 'images/fm-retirement. savings.png', alt: 'Promo Tabungan Pensiun Motion foto 2' },
+          { src: 'images/fm-retirement. savings.png', alt: 'Promo Tabungan Pensiun Motion foto 3' }
+        ]
+      }
     ];
-    let current = 0;
+    let p = 0; // produk yang aktif
+    let f = 0; // foto yang aktif di dalam produk
 
     const slideImg = document.getElementById('slide-img');
     const pill = document.getElementById('pill');
     const dotsBox = document.getElementById('dots');
+    const prevBtn = document.getElementById('prev');
+    const nextBtn = document.getElementById('next');
     const produkBtns = document.querySelectorAll('#menu-produk button');
+    const heroBg = document.getElementById('hero-bg');
 
-    // Buat titik indikator
-    slides.forEach((s, i) => {
-      const d = document.createElement('button');
-      d.type = 'button';
-      d.setAttribute('aria-label', 'Tampilkan slide ' + s.title);
-      d.addEventListener('click', () => show(i));
-      dotsBox.appendChild(d);
-    });
-    const dots = dotsBox.querySelectorAll('button');
+    // Muat semua background lebih dulu supaya pergantian mulus
+    produk.forEach(item => { const im = new Image(); im.src = item.bg; });
 
-    function show(i) {
-      current = (i + slides.length) % slides.length;
-      slideImg.src = slides[current].img;
-      slideImg.alt = slides[current].title;
-      pill.textContent = slides[current].title;
+    // Ganti background hero dengan efek fade
+    let bgAktif = null;
+    let bgTimer = null;
+    function gantiBackground(src) {
+      if (src === bgAktif) return;            // tidak berubah saat hanya geser foto
+      const pertama = bgAktif === null;
+      bgAktif = src;
+      clearTimeout(bgTimer);
+      if (pertama) {
+        heroBg.style.backgroundImage = `url('${src}')`;
+        return;
+      }
+      heroBg.style.opacity = 0;               // fade out
+      bgTimer = setTimeout(() => {
+        heroBg.style.backgroundImage = `url('${src}')`;
+        heroBg.style.opacity = 1;             // fade in
+      }, 300);
+    }
 
+    function render() {
+      const item = produk[p];
+      const foto = item.imgs[f];
+      slideImg.src = foto.src;
+      slideImg.alt = foto.alt;
+      pill.textContent = item.title;
+      gantiBackground(item.bg);
+
+      // Tombol produk di kanan
       produkBtns.forEach((b, idx) => {
-        const aktif = idx === current;
+        const aktif = idx === p;
         b.setAttribute('aria-pressed', aktif);
         b.className = b.className.replace(/\bbg-\S+|\bfrom-\S+|\bto-\S+/g, '').trim();
         b.classList.add(...(aktif
@@ -386,16 +440,28 @@
           : ['bg-black/30', 'hover:bg-white/15']));
       });
 
-      dots.forEach((d, idx) => {
-        d.className = 'h-2 rounded-full transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ' +
-          (idx === current ? 'w-6 bg-[#e8a317]' : 'w-2 bg-white/60 hover:bg-white');
-      });
+      // Panah dan titik hanya muncul kalau produk punya lebih dari 1 foto
+      const banyak = item.imgs.length > 1;
+      prevBtn.classList.toggle('hidden', !banyak);
+      nextBtn.classList.toggle('hidden', !banyak);
+      dotsBox.innerHTML = '';
+      if (banyak) {
+        item.imgs.forEach((_, i) => {
+          const d = document.createElement('button');
+          d.type = 'button';
+          d.setAttribute('aria-label', 'Tampilkan foto ' + (i + 1));
+          d.className = 'h-2 rounded-full transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ' +
+            (i === f ? 'w-6 bg-[#e8a317]' : 'w-2 bg-white/60 hover:bg-white');
+          d.addEventListener('click', () => { f = i; render(); });
+          dotsBox.appendChild(d);
+        });
+      }
     }
 
-    document.getElementById('prev').addEventListener('click', () => show(current - 1));
-    document.getElementById('next').addEventListener('click', () => show(current + 1));
-    produkBtns.forEach(b => b.addEventListener('click', () => show(Number(b.dataset.i))));
-    show(0);
+    prevBtn.addEventListener('click', () => { f = (f - 1 + produk[p].imgs.length) % produk[p].imgs.length; render(); });
+    nextBtn.addEventListener('click', () => { f = (f + 1) % produk[p].imgs.length; render(); });
+    produkBtns.forEach((b, idx) => b.addEventListener('click', () => { p = idx; f = 0; render(); }));
+    render();
 
     // Menu mobile
     const btnMenu = document.getElementById('btn-menu');

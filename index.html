@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rxyzsancta Studio</title>
-  <meta name="description" content="Rxyzsancta Studio: studio foto untuk wedding, prewedding, potret, keluarga, dan foto produk.">
+  <title>Selamat Datang di MNC Bank</title>
+  <meta name="description" content="Latihan merekreasi halaman utama MNC Bank menggunakan HTML dan Tailwind CSS.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,49 +12,86 @@
 </head>
 <body class="bg-white font-['Poppins',sans-serif] text-slate-800 antialiased">
 
-  <a href="#konten" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:text-[#0b1f33]">Lewati ke konten</a>
+  <a href="#konten" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:text-[#0b2a5e]">Lewati ke konten</a>
 
   <!-- HEADER -->
   <header class="sticky top-0 z-40 bg-white shadow-sm">
     <div class="mx-auto flex max-w-[1560px] items-center justify-between gap-4 px-4 py-4 sm:px-6">
-      <a href="#beranda" class="flex shrink-0 items-center gap-3 rounded">
-        <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#1f4fd8] text-white sm:h-12 sm:w-12">
-          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
-        </span>
-        <img data-images="logo" data-logo alt="" hidden class="h-10 w-10 object-contain sm:h-12 sm:w-12">
-        <span class="text-lg font-bold tracking-tight text-[#0b1f33] sm:text-xl">Rxyzsancta Studio</span>
+
+      <a href="#beranda" class="shrink-0 rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0b2a5e]">
+        <img src="images/logo MNC.Bank.jfif" alt="Logo MNC Bank" class="h-10 w-auto sm:h-12">
       </a>
 
+      <!-- Menu desktop -->
       <nav aria-label="Navigasi utama" class="hidden lg:block">
         <ul class="flex items-center gap-6 text-base font-medium xl:gap-8 xl:text-lg">
-          <li><a href="#layanan" class="rounded py-1 hover:text-[#1f4fd8]">Layanan</a></li>
-          <li><a href="#galeri" class="rounded py-1 hover:text-[#1f4fd8]">Galeri</a></li>
-          <li><a href="#harga" class="rounded py-1 hover:text-[#1f4fd8]">Paket &amp; Harga</a></li>
-          <li><a href="#tentang" class="rounded py-1 hover:text-[#1f4fd8]">Tentang</a></li>
-          <li><a href="#artikel" class="rounded py-1 hover:text-[#1f4fd8]">Tips</a></li>
-          <li><a href="#faq" class="rounded py-1 hover:text-[#1f4fd8]">FAQ</a></li>
+          <li>
+            <a href="#kebutuhan" class="flex items-center gap-1 rounded py-1 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">
+              Individu
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#promo" class="flex items-center gap-1 rounded py-1 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">
+              Bisnis
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#motionbank" class="flex items-center gap-1 rounded py-1 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">
+              Layanan Digital
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#tentang" class="flex items-center gap-1 rounded py-1 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">
+              Tentang MNC Bank
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#kontak" class="flex items-center gap-1 rounded py-1 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">
+              Hubungan Investor
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+            </a>
+          </li>
         </ul>
       </nav>
 
+      <!-- Aksi kanan -->
       <div class="flex items-center gap-3 xl:gap-4">
-        <a href="#kontak" class="flex items-center gap-2 rounded-lg bg-[#1f4fd8] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#163aa6] sm:px-5 sm:py-3 sm:text-base">
-          Pesan Sesi Foto
+        <span class="hidden items-center gap-1 font-semibold sm:flex" aria-label="Bahasa Indonesia">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>
+          ID
+        </span>
+        <button type="button" aria-label="Cari" class="hidden rounded p-1 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e] sm:block">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <a href="https://mncbank.co.id/" class="hidden items-center gap-2 rounded-lg bg-[#8a6410] px-5 py-3 font-semibold text-white transition hover:bg-[#6f500d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e] md:flex">
+          e-biz
           <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg>
         </a>
-        <button id="btn-menu" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Buka menu" class="rounded p-2 hover:bg-slate-100 lg:hidden">
+        <a href="#motionbank" class="flex items-center gap-2 rounded-lg bg-[#0b2a5e] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#08204a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8a6410] sm:px-5 sm:py-3 sm:text-base">
+          MotionBank
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>
+        </a>
+
+        <!-- Tombol menu mobile -->
+        <button id="btn-menu" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Buka menu"
+                class="rounded p-2 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-[#0b2a5e] lg:hidden">
           <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
 
+    <!-- Menu mobile -->
     <nav id="menu-mobile" aria-label="Navigasi seluler" class="hidden border-t border-slate-200 bg-white lg:hidden">
       <ul class="mx-auto max-w-[1560px] px-4 py-2 font-medium sm:px-6">
-        <li><a href="#layanan" class="block py-3">Layanan</a></li>
-        <li><a href="#galeri" class="block py-3">Galeri</a></li>
-        <li><a href="#harga" class="block py-3">Paket &amp; Harga</a></li>
-        <li><a href="#tentang" class="block py-3">Tentang</a></li>
-        <li><a href="#artikel" class="block py-3">Tips</a></li>
-        <li><a href="#faq" class="block py-3">FAQ</a></li>
+        <li><a href="#kebutuhan" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-[#0b2a5e]">Individu</a></li>
+        <li><a href="#promo" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-[#0b2a5e]">Bisnis</a></li>
+        <li><a href="#motionbank" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-[#0b2a5e]">Layanan Digital</a></li>
+        <li><a href="#tentang" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-[#0b2a5e]">Tentang MNC Bank</a></li>
+        <li><a href="#kontak" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-[#0b2a5e]">Hubungan Investor</a></li>
       </ul>
     </nav>
   </header>
@@ -62,177 +99,463 @@
   <main id="konten">
 
     <!-- HERO -->
-    <section id="beranda" class="relative overflow-hidden bg-[#0b1f33] text-white">
-      <div id="hero-bg" class="absolute inset-0 transition-opacity duration-500 motion-reduce:transition-none" aria-hidden="true"></div>
-      <div class="absolute inset-0 bg-gradient-to-r from-black/40 via-black/10 to-transparent" aria-hidden="true"></div>
+    <section id="beranda" class="relative overflow-hidden bg-[#2b2623] text-white">
+      <!-- Layer background yang berganti sesuai produk -->
+      <div id="hero-bg" class="absolute inset-0 bg-cover bg-center transition-opacity duration-500 motion-reduce:transition-none" aria-hidden="true"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-black/55 via-black/20 to-transparent" aria-hidden="true"></div>
 
-      <div class="relative mx-auto grid max-w-[1560px] items-center gap-10 px-4 py-12 sm:px-6 lg:min-h-[720px] lg:grid-cols-[minmax(0,1fr)_17rem] lg:py-16">
+      <div class="relative mx-auto grid max-w-[1560px] items-center gap-10 px-4 py-12 sm:px-6 lg:min-h-[760px] lg:grid-cols-[minmax(0,1fr)_17rem] lg:py-16">
+
+        <!-- Kiri: judul dan slider -->
         <div>
-          <p id="pill" class="mb-6 inline-block rounded-full border border-white/20 bg-white/10 px-8 py-4 text-xl font-semibold backdrop-blur sm:text-2xl"></p>
-          <h1 id="judul" class="mb-10 max-w-2xl text-4xl font-semibold leading-tight sm:text-5xl lg:text-[52px]"></h1>
+          <p id="pill" class="mb-6 inline-block rounded-full border border-white/20 bg-white/10 px-8 py-4 text-xl font-semibold backdrop-blur sm:text-2xl">Tabungan Dahsyat</p>
+          <h1 id="judul" class="mb-10 max-w-2xl text-4xl font-semibold leading-tight sm:text-5xl lg:text-[52px]">Hadir dengan Hadiah yang Dahsyat!</h1>
 
-          <div class="relative w-full max-w-[26rem] rounded-3xl border border-white/20 bg-white/10 p-6 backdrop-blur" role="region" aria-roledescription="carousel" aria-label="Rincian paket foto">
-            <div class="flex min-h-[26rem] flex-col gap-4 rounded-2xl bg-white/10 p-4" aria-live="polite">
-              <img id="slide-images" alt="" class="aspect-[4/3] w-full rounded-xl object-cover">
-              <div class="flex flex-col gap-2 px-2 pb-2">
-                <p id="slide-label" class="text-sm font-semibold uppercase tracking-widest text-[#f2a93b]"></p>
-                <p id="slide-judul" class="text-xl font-semibold leading-snug"></p>
-                <p id="slide-isi" class="text-blue-100"></p>
-              </div>
+          <!-- Slider -->
+          <div class="relative w-full max-w-[26rem] rounded-3xl border border-white/20 bg-white/10 p-6 backdrop-blur" role="region" aria-roledescription="carousel" aria-label="Promo produk">
+            <div class="flex h-72 items-center justify-center overflow-hidden rounded-2xl sm:h-80" aria-live="polite">
+              <img id="slide-img" src="images/photo1.jpeg" alt="Promo Tabungan Dahsyat" class="h-full w-auto max-w-full rounded-2xl object-contain">
             </div>
-            <button id="prev" type="button" aria-label="Slide sebelumnya" class="absolute left-0 top-[calc(50%-1.25rem)] flex h-11 w-11 -translate-x-1/2 items-center justify-center rounded-full bg-[#f2a93b] text-[#0b1f33] shadow-lg transition hover:bg-[#d98f1f]">
+
+            <button id="prev" type="button" aria-label="Slide sebelumnya"
+                    class="absolute left-2 top-[calc(50%-1.25rem)] flex h-11 w-11 items-center justify-center rounded-full bg-[#8a6410] text-white shadow-lg transition hover:bg-[#6f500d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:left-0 sm:-translate-x-1/2">
               <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M16 10H4m6-6-6 6 6 6"/></svg>
             </button>
-            <button id="next" type="button" aria-label="Slide berikutnya" class="absolute right-0 top-[calc(50%-1.25rem)] flex h-11 w-11 translate-x-1/2 items-center justify-center rounded-full bg-[#f2a93b] text-[#0b1f33] shadow-lg transition hover:bg-[#d98f1f]">
+            <button id="next" type="button" aria-label="Slide berikutnya"
+                    class="absolute right-2 top-[calc(50%-1.25rem)] flex h-11 w-11 items-center justify-center rounded-full bg-[#8a6410] text-white shadow-lg transition hover:bg-[#6f500d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:right-0 sm:translate-x-1/2">
               <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg>
             </button>
+
             <div id="dots" class="mt-4 flex items-center justify-center gap-2"></div>
           </div>
         </div>
 
-        <ul id="menu-produk" class="grid grid-cols-2 gap-3 lg:grid-cols-1 lg:gap-4" aria-label="Pilih jenis sesi"></ul>
+        <!-- Kanan: tombol produk -->
+        <ul id="menu-produk" class="grid grid-cols-2 gap-3 lg:grid-cols-1 lg:gap-4" aria-label="Pilih produk">
+          <li>
+            <button type="button" data-i="0" class="flex w-full items-center gap-3 rounded-2xl border border-white/10 px-4 py-4 text-left text-base font-semibold backdrop-blur transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:text-lg">
+              <img src="images/photo1.jpeg" alt="" class="h-7 w-7 shrink-0 object-contain mix-blend-screen">
+              Tabungan Dahsyat
+            </button>
+          </li>
+          <li>
+            <button type="button" data-i="1" class="flex w-full items-center gap-3 rounded-2xl border border-white/10 px-4 py-4 text-left text-base font-semibold backdrop-blur transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:text-lg">
+              <img src="images/photo2.jpeg" alt="" class="h-7 w-7 shrink-0 object-contain mix-blend-screen">
+              Tabungan Motion Bonus
+            </button>
+          </li>
+          <li>
+            <button type="button" data-i="2" class="flex w-full items-center gap-3 rounded-2xl border border-white/10 px-4 py-4 text-left text-base font-semibold backdrop-blur transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:text-lg">
+              <img src="images/photo3.jpeg" alt="" class="h-7 w-7 shrink-0 object-contain mix-blend-screen">
+              Kartu Kredit
+            </button>
+          </li>
+          <li>
+            <button type="button" data-i="3" class="flex w-full items-center gap-3 rounded-2xl border border-white/10 px-4 py-4 text-left text-base font-semibold backdrop-blur transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:text-lg">
+              <img src="images/photo4.jpeg" alt="" class="h-7 w-7 shrink-0 object-contain mix-blend-screen">
+              Tabungan Pensiun Motion
+            </button>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- LAYANAN -->
-    <section id="layanan" class="bg-[#0b1f33]">
+    <!-- TEMUKAN KEBUTUHAN -->
+    <section id="kebutuhan" class="bg-[#0b2a5e] bg-[url(images/bg-find-your-needs.webp)] bg-cover bg-center">
       <div class="mx-auto max-w-6xl px-4 py-16">
-        <h2 class="mb-2 text-center text-2xl font-bold text-white md:text-3xl">Temukan Sesi Foto Anda</h2>
-        <p class="mb-10 text-center text-blue-100">Pilih jenis foto yang sesuai dengan momen Anda.</p>
-        <div id="isi-layanan" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
-      </div>
-    </section>
+        <h2 class="mb-2 text-center text-2xl font-bold text-white md:text-3xl">Temukan Kebutuhan Anda</h2>
+        <p class="mb-10 text-center text-blue-100">Temukan solusi perbankan yang sesuai dengan kebutuhan Anda</p>
 
-    <!-- GALERI -->
-    <section id="galeri" class="bg-[#071428] text-white">
-      <div class="mx-auto max-w-6xl px-4 py-16">
-        <h2 class="mb-3 text-center text-2xl font-bold md:text-4xl">Galeri Rxyzsancta Studio</h2>
-        <p class="mb-12 text-center text-blue-100">Cuplikan hasil sesi foto yang sudah kami kerjakan.</p>
-        <div id="isi-galeri" class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4"></div>
-        <div class="mt-12 text-center">
-          <a href="#kontak" class="inline-block rounded-lg bg-[#f2a93b] px-8 py-4 font-semibold text-[#0b1f33] transition hover:bg-[#d98f1f]">Pesan Sesi Foto Anda</a>
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+          <article class="rounded-2xl bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:bg-[#f8f3e8] hover:shadow-lg">
+            <img src="images/photo1.jpeg" alt="Ikon simpanan" class="mb-4 h-14 w-14">
+            <h3 class="mb-2 text-xl font-semibold text-[#0b2a5e]">Simpanan</h3>
+            <p class="mb-4 text-slate-600">Solusi menabung aman dan praktis untuk kebutuhan finansial Anda.</p>
+            <a href="https://mncbank.co.id/individu/simpanan" class="font-semibold text-[#8a6410] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Lihat Selengkapnya →</a>
+          </article>
+
+          <article class="rounded-2xl bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:bg-[#f8f3e8] hover:shadow-lg">
+            <img src="images/photo2.jpeg" alt="Ikon kartu kredit" class="mb-4 h-14 w-14">
+            <h3 class="mb-2 text-xl font-semibold text-[#0b2a5e]">Kartu Kredit</h3>
+            <p class="mb-4 text-slate-600">Kemudahan transaksi dengan kartu kredit yang aman dan fleksibel.</p>
+            <a href="https://mncbank.co.id/individu/kartu-kredit" class="font-semibold text-[#8a6410] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Lihat Selengkapnya →</a>
+          </article>
+
+          <article class="rounded-2xl bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:bg-[#f8f3e8] hover:shadow-lg">
+            <img src="images/karamel.jpeg" alt="Ikon digital banking" class="mb-4 h-14 w-14">
+            <h3 class="mb-2 text-xl font-semibold text-[#0b2a5e]">Digital Banking</h3>
+            <p class="mb-4 text-slate-600">Layanan perbankan digital yang praktis, aman, dan terintegrasi.</p>
+            <a href="https://mncbank.co.id/digital-banking" class="font-semibold text-[#8a6410] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Lihat Selengkapnya →</a>
+          </article>
+
+          <article class="rounded-2xl bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:bg-[#f8f3e8] hover:shadow-lg">
+            <img src="images/book.jpeg" alt="Ikon pinjaman" class="mb-4 h-14 w-14">
+            <h3 class="mb-2 text-xl font-semibold text-[#0b2a5e]">Pinjaman</h3>
+            <p class="mb-4 text-slate-600">Pembiayaan fleksibel untuk mendukung pertumbuhan bisnis Anda.</p>
+            <a href="https://mncbank.co.id/individu/pinjaman" class="font-semibold text-[#8a6410] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Lihat Selengkapnya →</a>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- TENTANG -->
+    <!-- PROMO -->
+    <section id="promo" class="bg-[#071638] bg-[url(images/bg-bankpromo.webp)] bg-cover bg-center text-white">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <h2 class="mb-3 text-center text-2xl font-bold md:text-4xl">Beragam Promo Menarik dari MNC Bank</h2>
+        <p class="mb-12 text-center text-blue-100">Dapatkan keuntungan lebih dari setiap transaksi dengan promo pilihan sepanjang tahun.</p>
+
+        <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+          <article class="group flex flex-col">
+            <a href="https://mncbank.co.id/promo" class="block overflow-hidden rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <img src="images/karamel.jpeg" alt="Promo Tap. Ride. Go MRT Jakarta dengan Kartu Kredit MNC Bank" class="aspect-square w-full object-cover transition duration-300 group-hover:scale-105">
+            </a>
+            <h3 class="mt-6 min-h-[3.5rem] text-lg font-bold uppercase leading-snug">Tap. Ride. Go - MRT Jakarta</h3>
+            <a href="https://mncbank.co.id/promo" class="mt-3 font-semibold text-[#d9a233] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lihat Selengkapnya →</a>
+          </article>
+
+          <article class="group flex flex-col">
+            <a href="https://mncbank.co.id/promo" class="block overflow-hidden rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <img src="images/kurma.jpeg" alt="Promo Daily Deals Cashback 300 Ribu Kartu Kredit MNC" class="aspect-square w-full object-cover transition duration-300 group-hover:scale-105">
+            </a>
+            <h3 class="mt-6 min-h-[3.5rem] text-lg font-bold uppercase leading-snug">Daily Deals - Kartu Kredit MNC...</h3>
+            <a href="https://mncbank.co.id/promo" class="mt-3 font-semibold text-[#d9a233] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lihat Selengkapnya →</a>
+          </article>
+
+          <article class="group flex flex-col">
+            <a href="https://mncbank.co.id/promo" class="block overflow-hidden rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <img src="images/kupu.jpeg" alt="Promo Kartu Kredit MNC Bank cashback Rp350.000" class="aspect-square w-full object-cover transition duration-300 group-hover:scale-105">
+            </a>
+            <h3 class="mt-6 min-h-[3.5rem] text-lg font-bold uppercase leading-snug">Kartu Kredit MNC Bank - Cashback...</h3>
+            <a href="https://mncbank.co.id/promo" class="mt-3 font-semibold text-[#d9a233] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lihat Selengkapnya →</a>
+          </article>
+
+          <article class="group flex flex-col">
+            <a href="https://mncbank.co.id/promo" class="block overflow-hidden rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <img src="images/rindang.jpeg" alt="Promo bebas iuran tahunan seumur hidup Kartu Kredit MNC Bank" class="aspect-square w-full object-cover transition duration-300 group-hover:scale-105">
+            </a>
+            <h3 class="mt-6 min-h-[3.5rem] text-lg font-bold uppercase leading-snug">Bebas Iuran Tahunan Seumur Hidup</h3>
+            <a href="https://mncbank.co.id/promo" class="mt-3 font-semibold text-[#d9a233] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lihat Selengkapnya →</a>
+          </article>
+
+        </div>
+
+        <div class="mt-12 text-center">
+          <a href="https://mncbank.co.id/promo" class="inline-block rounded-lg bg-[#8a6410] px-8 py-4 font-semibold text-white transition hover:bg-[#6f500d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lihat Semua Promo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOTIONBANK -->
+    <section id="motionbank" class="overflow-hidden bg-gradient-to-b from-[#1b3a6b] to-[#1a78e0] text-white">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-16 md:grid-cols-2 md:pt-0">
+        <div class="pb-4 md:pb-0">
+          <p class="mb-3 font-semibold">MotionBank</p>
+          <h2 class="mb-6 text-2xl font-semibold leading-snug md:text-4xl">Semua Layanan Perbankan dalam Satu Aplikasi</h2>
+          <p class="mb-8 font-medium">Nikmati kemudahan mengelola keuangan kapan saja melalui aplikasi MotionBank.</p>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="https://play.google.com/store/apps/details?id=com.mnc.mbanking" class="rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <img src="images/google-play.webp" alt="Unduh di Google Play" class="h-12 w-auto">
+            </a>
+            <a href="https://apps.apple.com/id/app/motionbank/id1506555741" class="rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <img src="images/app-store.webp" alt="Unduh di App Store" class="h-12 w-auto">
+            </a>
+          </div>
+        </div>
+        <div class="flex justify-center md:justify-end md:pt-16">
+          <img src="images/hp.jfif" alt="Tampilan aplikasi MotionBank di ponsel dengan maskot" class="w-full max-w-sm md:-mb-24 md:max-w-md">
+        </div>
+      </div>
+    </section>
+
+    <!-- MENGAPA MEMILIH -->
     <section id="tentang" class="bg-slate-50">
       <div class="mx-auto max-w-6xl px-4 py-16">
+
+        <!-- Judul + foto gedung -->
         <div class="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_34rem]">
           <div>
-            <h2 class="mb-5 text-3xl font-semibold text-[#0b1f33] md:text-5xl">Mengapa Memilih Rxyzsancta Studio</h2>
-            <p class="max-w-xl text-lg leading-relaxed text-slate-600">Kami studio foto yang membantu Anda mengabadikan momen penting dengan pencahayaan yang tepat dan arahan gaya yang nyaman. Studio ini menerima berbagai sesi potret, keluarga, dan event spesial. Dan juga menyediakan photo wisuda.</p>
+            <h2 class="mb-5 text-3xl font-semibold text-[#0b2a5e] md:text-5xl">Mengapa Memilih MNC Bank</h2>
+            <p class="max-w-xl text-lg leading-relaxed text-slate-600">Melayani dengan integritas tinggi, MNC Bank senantiasa memberikan kemudahan dan kecepatan dalam merespon berbagai kebutuhan nasabah dengan didukung oleh layanan perbankan yang prima dan inovatif.</p>
           </div>
-          <img data-images="studio" alt="Ruang studio dengan lampu softbox dan kamera di atas tripod" class="h-48 w-full rounded-2xl object-cover sm:h-52">
+          <img src="images/ui.jpeg" alt="Gedung MNC Bank dengan logo MNC Bank" class="h-48 w-full rounded-2xl object-cover sm:h-52 lg:h-52">
         </div>
-        <div id="isi-alasan" class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+
+        <!-- 4 kartu alasan -->
+        <div class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+          <article class="rounded-2xl p-6 text-center">
+            <img src="images/book.jpeg" alt="Ikon keamanan" class="mx-auto mb-5 h-14 w-14 object-contain">
+            <h3 class="mb-3 text-xl font-medium text-slate-900">Keamanan Tepercaya</h3>
+            <p class="text-slate-600">Sistem perbankan dengan standar keamanan tinggi untuk melindungi aset dan data Anda.</p>
+          </article>
+
+          <article class="rounded-2xl p-6 text-center">
+            <img src="images/photo1.jpeg" alt="Ikon layanan digital" class="mx-auto mb-5 h-14 w-14 object-contain">
+            <h3 class="mb-3 text-xl font-medium text-slate-900">Layanan Digital Modern</h3>
+            <p class="text-slate-600">Akses layanan perbankan kapan saja dan di mana saja melalui platform digital MotionBank.</p>
+          </article>
+
+          <article class="rounded-2xl p-6 text-center">
+            <img src="images/rindang.jpeg" alt="Ikon jaringan cabang" class="mx-auto mb-5 h-14 w-14 object-contain">
+            <h3 class="mb-3 text-xl font-medium text-slate-900">Jaringan Cabang Nasional</h3>
+            <p class="text-slate-600">Didukung jaringan kantor cabang dan ATM yang tersebar luas di berbagai kota besar Indonesia.</p>
+          </article>
+
+          <article class="rounded-2xl p-6 text-center">
+            <img src="images/photo3.jpeg" alt="Ikon ekosistem MNC Group" class="mx-auto mb-5 h-14 w-14 object-contain">
+            <h3 class="mb-3 text-xl font-medium text-slate-900">Ekosistem MNC Group</h3>
+            <p class="text-slate-600">Terintegrasi penuh dengan ekosistem bisnis MNC Group untuk memberikan benefit eksklusif.</p>
+          </article>
+
+        </div>
+
+        <!-- Tombol -->
+        <div class="mt-10 text-center">
+          <a href="https://mncbank.co.id/tentang-mnc-bank" class="inline-block rounded-lg bg-[#0b2a5e] px-7 py-3.5 font-semibold text-white transition hover:bg-[#08204a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8a6410]">Pelajari Lebih lanjut tentang MNC Bank</a>
+        </div>
       </div>
     </section>
 
-    <!-- PAKET & KALKULATOR -->
-    <section id="harga" class="bg-white">
+    <!-- KURS -->
+    <section id="kurs" class="bg-slate-50">
       <div class="mx-auto max-w-[1400px] px-4 py-16 sm:px-6">
-        <h2 class="mb-3 text-center text-2xl font-bold text-[#0b1f33] md:text-[40px]">Paket Foto &amp; Estimasi Biaya</h2>
-        <p class="mb-10 text-center text-lg text-slate-600">Lihat paket yang tersedia dan hitung perkiraan biaya sesi foto Anda.</p>
+        <h2 class="mb-3 text-center text-2xl font-bold text-[#0f2a52] md:text-[40px]">Informasi Kurs &amp; Perhitungan Nilai Tukar</h2>
+        <p class="mb-10 text-center text-lg text-slate-600">Pantau kurs terkini dan hitung nilai tukar mata uang dengan mudah.</p>
 
         <div class="grid items-start gap-8 lg:grid-cols-[minmax(0,8fr)_minmax(0,9fr)] lg:gap-16">
+
+          <!-- Kiri: tab, tabel kurs, suku bunga -->
           <div class="min-w-0">
-            <div role="tablist" aria-label="Informasi paket dan layanan tambahan" class="mb-6 grid grid-cols-2 gap-2 rounded-xl bg-slate-200/60 p-2">
-              <button id="tab-paket" type="button" role="tab" aria-selected="true" aria-controls="panel-paket" class="rounded-lg px-3 py-3 font-semibold text-slate-500 aria-selected:bg-[#1f4fd8] aria-selected:text-white sm:text-lg">Paket Sesi</button>
-              <button id="tab-addon" type="button" role="tab" aria-selected="false" aria-controls="panel-addon" class="rounded-lg px-3 py-3 font-semibold text-slate-500 aria-selected:bg-[#1f4fd8] aria-selected:text-white sm:text-lg">Layanan Tambahan</button>
+            <div role="tablist" aria-label="Informasi kurs dan suku bunga" class="mb-6 grid grid-cols-2 gap-2 rounded-xl bg-slate-200/60 p-2">
+              <button id="tab-kurs" type="button" role="tab" aria-selected="true" aria-controls="panel-kurs"
+                      class="flex items-center justify-center gap-2 rounded-lg px-3 py-3 font-semibold text-slate-600 aria-selected:bg-[#8a6410] aria-selected:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52] sm:text-lg">
+                <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 3v17h17M9 16v-5M14 16V7M19 16v-3"/></svg>
+                Informasi Kurs
+              </button>
+              <button id="tab-bunga" type="button" role="tab" aria-selected="false" aria-controls="panel-bunga"
+                      class="flex items-center justify-center gap-2 rounded-lg px-3 py-3 font-semibold text-slate-600 aria-selected:bg-[#8a6410] aria-selected:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52] sm:text-lg">
+                <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 15 6-6M9 9h.01M15 15h.01"/></svg>
+                Suku Bunga
+              </button>
             </div>
 
-            <div id="panel-paket" role="tabpanel" aria-labelledby="tab-paket" class="rounded-xl bg-white p-4 shadow-md sm:p-6">
-              <p class="mb-6 px-2 text-lg text-[#0b1f33]">Berikut adalah paket foto yang tersedia:</p>
+            <div id="panel-kurs" role="tabpanel" aria-labelledby="tab-kurs" class="rounded-xl bg-white p-4 shadow-md sm:p-6">
+              <p class="mb-8 px-2 text-lg text-[#0f2a52]">Update Terakhir : 29 November 2026 01.26</p>
               <div class="overflow-x-auto">
                 <table class="w-full min-w-[22rem] border-collapse text-left">
-                  <thead class="bg-slate-200/70 text-slate-500">
+                  <thead class="bg-slate-200/70 text-slate-700">
                     <tr class="text-base tracking-wider sm:text-lg">
-                      <th scope="col" class="w-2/5 border border-slate-200 px-4 py-4">PAKET</th>
-                      <th scope="col" class="border border-slate-200 px-4 py-4">MULAI DARI</th>
-                      <th scope="col" class="border border-slate-200 px-4 py-4">DURASI</th>
+                      <th scope="col" class="w-2/5 border border-slate-200 px-4 py-4 sm:px-7">CURRENCY</th>
+                      <th scope="col" class="border border-slate-200 px-4 py-4 sm:px-7">BUY</th>
+                      <th scope="col" class="border border-slate-200 px-4 py-4 sm:px-7">SELL</th>
                     </tr>
                   </thead>
-                  <tbody id="isi-paket" class="text-slate-500"></tbody>
+                  <tbody id="isi-kurs" class="text-slate-600"></tbody>
                 </table>
               </div>
             </div>
 
-            <div id="panel-addon" role="tabpanel" aria-labelledby="tab-addon" hidden class="rounded-xl bg-white p-4 shadow-md sm:p-6">
-              <div class="overflow-x-auto">
-                <table class="w-full min-w-[22rem] border-collapse text-left">
-                  <thead class="bg-slate-200/70 text-slate-500">
-                    <tr class="text-base tracking-wider sm:text-lg">
-                      <th scope="col" class="w-3/5 border border-slate-200 px-4 py-4">LAYANAN</th>
-                      <th scope="col" class="border border-slate-200 px-4 py-4">BIAYA</th>
-                    </tr>
-                  </thead>
-                  <tbody id="isi-addon" class="text-slate-500"></tbody>
-                </table>
-              </div>
-            </div>
+            <div id="panel-bunga" role="tabpanel" aria-labelledby="tab-bunga" hidden class="rounded-xl bg-white p-6 py-16 text-center text-slate-600 shadow-md">Data belum tersedia</div>
           </div>
 
+          <!-- Kanan: kalkulator kurs -->
           <div class="min-w-0">
-            <div class="mb-9">
-              <h3 class="text-2xl font-bold text-[#0b1f33] md:text-3xl">Kalkulator Sesi Foto</h3>
-              <p class="text-slate-600">Hitung perkiraan biaya dengan mudah dan cepat.</p>
+            <div class="mb-9 flex items-center gap-3">
+              <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#8a6410] text-white">
+                <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 8.5h4M9 6.5v4M13.5 8.5h4M7.5 14l3 3m0-3-3 3M13.5 14.5h4M13.5 17h4"/></svg>
+              </span>
+              <div>
+                <h3 class="text-2xl font-bold text-[#0f2a52] md:text-3xl">Kalkulator Kurs</h3>
+                <p class="text-slate-600">Hitung nilai tukar dengan mudah dan cepat.</p>
+              </div>
             </div>
+
             <div class="rounded-xl bg-white p-5 shadow-md sm:p-7">
-              <label for="paket" class="mb-2 block text-sm font-semibold">Pilih Paket</label>
-              <select id="paket" class="mb-4 w-full rounded-xl border border-slate-300 bg-white px-3 py-3 text-lg"></select>
+              <label for="nominal" class="mb-2 block text-sm font-semibold">Jumlah Nominal</label>
+              <input id="nominal" type="number" min="0" placeholder="Masukkan jumlah"
+                     class="mb-4 w-full rounded-xl border border-slate-300 px-4 py-3 text-lg focus:outline-2 focus:outline-[#0f2a52]">
 
-              <label for="jam" class="mb-2 block text-sm font-semibold">Tambahan Jam Pemotretan</label>
-              <input id="jam" type="number" min="0" placeholder="0" class="mb-4 w-full rounded-xl border border-slate-300 px-4 py-3 text-lg">
-
-              <fieldset class="mb-4">
-                <legend class="mb-2 text-sm font-semibold">Layanan Tambahan</legend>
-                <div id="daftar-addon" class="grid gap-2"></div>
-              </fieldset>
+              <div class="mb-4 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-end gap-3 sm:gap-9">
+                <div>
+                  <label for="dari" class="mb-2 block text-sm font-semibold">Dari</label>
+                  <select id="dari" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-lg focus:outline-2 focus:outline-[#0f2a52]"></select>
+                </div>
+                <button id="tukar" type="button" aria-label="Tukar mata uang asal dan tujuan"
+                        class="mb-1 flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-xl text-slate-600 hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52]">⇄</button>
+                <div>
+                  <label for="ke" class="mb-2 block text-sm font-semibold">Ke</label>
+                  <select id="ke" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-lg focus:outline-2 focus:outline-[#0f2a52]"></select>
+                </div>
+              </div>
 
               <div class="mb-4 rounded-xl bg-slate-50 px-4 py-4 text-center" aria-live="polite">
-                <p class="mb-2 text-slate-600">Estimasi Biaya:</p>
+                <p class="mb-2 text-slate-600">Estimasi Nilai Tukar:</p>
                 <p id="hasil" class="break-words pb-2 text-3xl font-bold text-slate-900">Rp 0</p>
               </div>
 
-              <button id="reset" type="button" class="mb-4 w-full rounded-xl bg-[#eef3ff] py-3.5 text-lg text-slate-700 shadow-sm hover:bg-[#dde8ff]">Reset</button>
-              <button id="hitung" type="button" class="w-full rounded-xl bg-[#0b1f33] py-3.5 text-lg font-semibold text-white hover:bg-[#071428]">Hitung</button>
+              <button id="reset" type="button" class="mb-4 flex w-full items-center justify-center gap-3 rounded-xl bg-[#f9f4e9] py-3.5 text-lg text-slate-700 shadow-sm hover:bg-[#f1e9d6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52]">Reset <span aria-hidden="true">🔄</span></button>
+              <button id="hitung" type="button" class="w-full rounded-xl bg-[#122c52] py-3.5 text-lg font-semibold text-white hover:bg-[#0b1f3d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8a6410]">Hitung</button>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- TIPS -->
-    <section id="artikel" class="bg-slate-50">
+    <!-- BERITA & PENGUMUMAN -->
+    <section id="berita" class="bg-white">
       <div class="mx-auto max-w-[1580px] px-4 py-12">
-        <h2 class="mb-6 text-center text-3xl font-semibold text-[#0b1f33] md:text-[44px]">Tips Sebelum Foto</h2>
-        <p class="mb-12 text-center text-lg text-slate-600 md:text-xl">Persiapan sederhana agar hasil foto Anda lebih maksimal.</p>
-        <div id="isi-artikel" class="grid grid-cols-1 gap-8 md:grid-cols-3"></div>
+        <h2 class="mb-6 text-center text-3xl font-semibold text-[#0f2a52] md:text-[44px]">Berita &amp; Pengumuman</h2>
+        <p class="mb-12 text-center text-lg text-slate-600 md:text-xl">Ikuti perkembangan terbaru, informasi korporasi, dan pengumuman penting dari MNC Bank.</p>
+
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+
+          <article class="flex flex-col overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm transition hover:shadow-lg">
+            <img src="images/ui.jpeg" alt="Kegiatan literasi keuangan MNC Bank di RPTRA Kebon Sirih" class="aspect-[16/9] w-full rounded-xl object-cover">
+            <div class="flex grow flex-col p-5 pt-8">
+              <h3 class="mb-4 text-lg leading-relaxed text-[#0f2a52] xl:text-xl">MNC Bank Perkuat Literasi Keuangan Masyarakat melalui Edukasi Bersama PKK Kelurahan Kebon Sirih</h3>
+              <a href="https://mncbank.co.id/tentang-mnc-bank/berita-dan-pengumuman" aria-label="Lihat selengkapnya: literasi keuangan bersama PKK Kebon Sirih"
+                 class="mt-auto inline-flex items-center gap-5 self-start rounded font-semibold text-[#8a6410] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52]">
+                Lihat Selengkapnya
+                <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="flex flex-col overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm transition hover:shadow-lg">
+            <img src="images/bebas.jpeg" alt="Foto bersama peserta edukasi literasi keuangan pelajar SMA di Bogor" class="aspect-[16/9] w-full rounded-xl object-cover">
+            <div class="flex grow flex-col p-5 pt-8">
+              <h3 class="mb-4 text-lg leading-relaxed text-[#0f2a52] xl:text-xl">MNC Bank Bersama MNC Peduli Gelar Edukasi Literasi Keuangan untuk Pelajar SMA di Bogor</h3>
+              <a href="https://mncbank.co.id/news/mnc-bank-bersama-mnc-peduli-gelar-edukasi-literasi-keuangan-untuk-pelajar-sma-di-bogor" aria-label="Lihat selengkapnya: edukasi literasi keuangan untuk pelajar SMA di Bogor"
+                 class="mt-auto inline-flex items-center gap-5 self-start rounded font-semibold text-[#8a6410] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52]">
+                Lihat Selengkapnya
+                <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="flex flex-col overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm transition hover:shadow-lg">
+            <img src="images/rindang.jpeg" alt="Peluncuran kartu kredit MNC Bank bersama JCB dan Kawasaki" class="aspect-[16/9] w-full rounded-xl object-cover">
+            <div class="flex grow flex-col p-5 pt-8">
+              <h3 class="mb-4 text-lg leading-relaxed text-[#0f2a52] xl:text-xl">MNC Bank Gandeng JCB dan Kawasaki Motor Indonesia, Hadirkan Produk Kartu Kredit untuk Gaya Hidup Modern</h3>
+              <a href="https://mncbank.co.id/tentang-mnc-bank/berita-dan-pengumuman" aria-label="Lihat selengkapnya: kartu kredit bersama JCB dan Kawasaki"
+                 class="mt-auto inline-flex items-center gap-5 self-start rounded font-semibold text-[#8a6410] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52]">
+                Lihat Selengkapnya
+                <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="mt-12 text-center">
+          <a href="https://mncbank.co.id/tentang-mnc-bank/berita-dan-pengumuman" class="inline-block rounded-lg bg-[#8a6410] px-8 py-3.5 text-lg font-semibold text-white transition hover:bg-[#6f500d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52]">Lihat semua berita &amp; media</a>
+        </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section id="faq" class="bg-white">
-      <div class="mx-auto max-w-4xl px-4 py-16 lg:py-24">
-        <h2 class="mb-6 text-center text-3xl font-semibold text-[#0b1f33] md:text-[44px]">Butuh Bantuan?</h2>
-        <p class="mb-10 text-center text-lg text-slate-600 md:text-xl">Jawaban untuk pertanyaan yang sering diajukan.</p>
-        <div id="isi-faq" class="space-y-4"></div>
+    <!-- BANTUAN -->
+    <section id="bantuan" class="bg-slate-50">
+      <div class="mx-auto max-w-[1580px] px-4 py-16 lg:py-24">
+        <h2 class="mb-6 text-center text-3xl font-semibold text-[#0f2a52] md:text-[44px]">Butuh Bantuan?</h2>
+        <p class="mb-10 text-center text-lg text-slate-600 md:text-xl">Kami siap melayani dan menyelesaikan pertanyaan Anda.</p>
+
+        <ul class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <li>
+            <a href="https://mncbank.co.id/faq" class="flex h-full flex-col rounded-xl border border-slate-100 bg-white p-6 shadow-sm transition hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52] xl:p-[30px]">
+              <h3 class="mb-6 grow text-xl font-medium leading-[1.4] text-[#0f2a52] xl:min-h-[140px] xl:text-2xl">Informasi mengenai tingkat bunga penjaminan LPS yang berlaku saat ini.</h3>
+              <span class="flex items-center gap-2 border-t border-slate-100 pt-7 text-[15px] font-medium text-[#8a6410]">
+                Lihat Solusi
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="https://mncbank.co.id/faq" class="flex h-full flex-col rounded-xl border border-slate-100 bg-white p-6 shadow-sm transition hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52] xl:p-[30px]">
+              <h3 class="mb-6 grow text-xl font-medium leading-[1.4] text-[#0f2a52] xl:min-h-[140px] xl:text-2xl">Apa yang harus saya lakukan jika Kartu Debit MNC terblokir?</h3>
+              <span class="flex items-center gap-2 border-t border-slate-100 pt-7 text-[15px] font-medium text-[#8a6410]">
+                Lihat Solusi
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="https://mncbank.co.id/faq" class="flex h-full flex-col rounded-xl border border-slate-100 bg-white p-6 shadow-sm transition hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52] xl:p-[30px]">
+              <h3 class="mb-6 grow text-xl font-medium leading-[1.4] text-[#0f2a52] xl:min-h-[140px] xl:text-2xl">Apa yang harus saya lakukan jika Kartu Kredit MNC saya hilang?</h3>
+              <span class="flex items-center gap-2 border-t border-slate-100 pt-7 text-[15px] font-medium text-[#8a6410]">
+                Lihat Solusi
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="https://mncbank.co.id/faq" class="flex h-full flex-col rounded-xl border border-slate-100 bg-white p-6 shadow-sm transition hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52] xl:p-[30px]">
+              <h3 class="mb-6 grow text-xl font-medium leading-[1.4] text-[#0f2a52] xl:min-h-[140px] xl:text-2xl">Apa yang harus saya lakukan jika lupa PIN ATM Kartu Debit MNC?</h3>
+              <span class="flex items-center gap-2 border-t border-slate-100 pt-7 text-[15px] font-medium text-[#8a6410]">
+                Lihat Solusi
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="mt-12 text-center">
+          <a href="https://mncbank.co.id/faq" class="inline-block rounded-lg bg-[#8a6410] px-8 py-3.5 text-lg font-semibold text-white transition hover:bg-[#6f500d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f2a52]">Lihat semua FAQ</a>
+        </div>
       </div>
     </section>
 
-    <!-- KONTAK -->
-    <section id="kontak" class="bg-gradient-to-r from-[#12306b] to-[#1f4fd8] text-white">
-      <div class="mx-auto max-w-6xl px-4 py-12 md:min-h-[260px]">
-        <div class="max-w-xl text-center md:text-left">
-          <h2 class="mb-3 text-2xl font-semibold md:text-3xl">Pesan Sesi di Rxyzsancta Studio</h2>
-          <p class="mb-6 text-sm leading-relaxed md:text-base">Ceritakan momen yang ingin Anda abadikan. Kami bantu pilihkan paket dan jadwalnya.</p>
-          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:justify-center md:justify-start">
-            <a href="mailto:emailanda@contoh.com" class="rounded-lg bg-[#0b1f33] px-5 py-2.5 text-center text-sm font-semibold text-white hover:bg-[#071428]">Kirim Email</a>
-            <a href="tel:+6282150638049" class="rounded-lg bg-[#f2a93b] px-5 py-2.5 text-center text-sm font-semibold text-[#0b1f33] hover:bg-[#d98f1f]">+6282150638049</a>
-            <a href="https://wa.me/6282150638049" class="rounded-lg bg-[#0b1f33] px-5 py-2.5 text-center text-sm font-semibold text-white hover:bg-[#071428]">+6282150638049</a>
+    <!-- CTA KONTAK -->
+    <section id="kontak"
+      class="relative overflow-hidden bg-[#134b93] bg-[url(images/bg-cta.webp)] bg-cover bg-center text-white">
+
+      <div class="relative mx-auto flex max-w-6xl flex-col px-4 pt-10 md:min-h-[260px] md:justify-center md:py-10">
+
+        <!-- Teks dan tombol -->
+        <div class="relative z-10 max-w-xl text-center md:text-left">
+          <h2 class="mb-3 text-2xl font-semibold md:text-3xl">Hubungi Layanan Kami</h2>
+          <p class="mb-6 text-sm leading-relaxed md:text-base">
+            Nikmati layanan perbankan MNC Bank yang siap melayani Anda 24 jam sehari, 7 hari seminggu.
+            Untuk informasi lebih lanjut, hubungi Call Center kami di bawah ini.
+          </p>
+
+          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:justify-center md:flex-nowrap md:justify-start">
+
+            <!-- Hubungi Kami Sekarang -->
+            <a href="https://mncbank.co.id/tentang-mnc-bank/kontak-kami/hubungi-kami"
+               class="inline-flex items-center justify-center whitespace-nowrap rounded-lg bg-[#0f2d5a] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#0a2145] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              Hubungi Kami Sekarang
+            </a>
+
+            <!-- Call Center (ikon headset) -->
+            <a href="tel:1500188"
+               class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#8a6410] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#6f500d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 14v-2a8 8 0 0 1 16 0v2"/>
+                <rect x="2.5" y="13" width="4" height="6" rx="1.5"/>
+                <rect x="17.5" y="13" width="4" height="6" rx="1.5"/>
+                <path d="M19.5 19c0 1.7-1.8 2.5-4 2.5h-2"/>
+              </svg>
+              1500188
+            </a>
+
+            <!-- WhatsApp (ikon WA) -->
+            <a href="https://wa.me/628888888888"
+               class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#0f2d5a] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#0a2145] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <svg class="h-5 w-5 text-[#e0a82e]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+              0888 888 8888
+            </a>
           </div>
         </div>
+
+        <!-- Foto orang: kecil, menempel di bawah section -->
+        <img src="images/book.jpeg" alt="Layanan Call Center MNC Bank"
+             class="relative z-10 mx-auto mt-6 h-[210px] w-auto object-contain object-bottom
+                    md:absolute md:bottom-0 md:right-4 md:mx-0 md:mt-0 md:h-[250px] lg:right-10">
       </div>
     </section>
   </main>
@@ -240,340 +563,280 @@
   <!-- FOOTER -->
   <footer class="bg-[#07111f] text-white">
     <div class="mx-auto max-w-[1400px] px-4 pb-10 pt-12 sm:px-6">
+
+      <!-- Baris atas: logo dan alamat -->
       <div class="flex flex-col items-start gap-5 border-b border-white/15 pb-8 sm:flex-row sm:items-center sm:gap-8">
-        <span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#1f4fd8]">
-          <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
-        </span>
-        <img data-images="logo" data-logo alt="" hidden class="h-14 w-14 shrink-0 object-contain">
+        <img src="images/kurma.jpeg" alt="Logo MNC Bank" class="h-14 w-auto shrink-0">
         <div>
-          <h2 class="mb-2 text-xl font-semibold">Rxyzsancta Studio</h2>
-          <p class="text-slate-300">Parompong, Bandung Barat, 40551</p>
+          <h2 class="mb-2 text-xl font-semibold">Kantor Pusat PT Bank MNC Internasional Tbk</h2>
+          <p class="text-slate-300">MNC Bank Tower, Jl. Kebon Sirih No. 21-27, Kb. Sirih, Kec. Menteng, Jakarta Pusat, DKI Jakarta 10340</p>
         </div>
       </div>
 
-      <div class="grid grid-cols-1 gap-10 py-10 sm:grid-cols-2 lg:grid-cols-4">
+      <!-- Kolom menu -->
+      <div class="grid grid-cols-1 gap-10 py-10 sm:grid-cols-2 lg:grid-cols-5">
+
+        <!-- Individu -->
         <div>
-          <h2 class="mb-6 text-lg font-bold">Layanan</h2>
+          <h2 class="mb-6 text-lg font-bold">Individu</h2>
           <ul class="space-y-4 text-[15px] text-slate-200">
-            <li><a href="#layanan" class="hover:text-[#f2a93b] hover:underline">Foto Wedding</a></li>
-            <li><a href="#layanan" class="hover:text-[#f2a93b] hover:underline">Foto Prewedding</a></li>
-            <li><a href="#layanan" class="hover:text-[#f2a93b] hover:underline">Potret &amp; Keluarga</a></li>
-            <li><a href="#layanan" class="hover:text-[#f2a93b] hover:underline">Foto Produk</a></li>
+            <li><a href="https://mncbank.co.id/individu/simpanan" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Simpanan</a></li>
+            <li><a href="https://mncbank.co.id/individu/kartu-kredit" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Kartu Kredit</a></li>
+            <li><a href="https://mncbank.co.id/individu/pinjaman" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Pinjaman</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Bancassurance</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Safe Deposit Box (SDB)</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Treasury &amp; International Banking</a></li>
           </ul>
         </div>
+
+        <!-- Bisnis dan Layanan Digital -->
         <div>
-          <h2 class="mb-6 text-lg font-bold">Studio</h2>
+          <h2 class="mb-6 text-lg font-bold">Bisnis</h2>
           <ul class="space-y-4 text-[15px] text-slate-200">
-            <li><a href="#tentang" class="hover:text-[#f2a93b] hover:underline">Tentang Kami</a></li>
-            <li><a href="#galeri" class="hover:text-[#f2a93b] hover:underline">Galeri</a></li>
-            <li><a href="#harga" class="hover:text-[#f2a93b] hover:underline">Paket &amp; Harga</a></li>
-            <li><a href="#faq" class="hover:text-[#f2a93b] hover:underline">FAQ</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Simpanan</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Kartu Kredit</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Pinjaman</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Treasury &amp; International Banking</a></li>
+          </ul>
+          <h2 class="mb-6 mt-8 text-lg font-bold">Layanan Digital</h2>
+          <ul class="space-y-4 text-[15px] text-slate-200">
+            <li><a href="#motionbank" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Individu</a></li>
+            <li><a href="#motionbank" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Bisnis</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Video Tutorial</a></li>
           </ul>
         </div>
+
+        <!-- Tentang MNC Bank -->
         <div>
-          <h2 class="mb-6 text-lg font-bold">Kontak</h2>
+          <h2 class="mb-6 text-lg font-bold">Tentang MNC Bank</h2>
           <ul class="space-y-4 text-[15px] text-slate-200">
-            <li>Email: roxyzsancta@gmail.com</li>
-            <li>WhatsApp: +6282150638049</li>
-            <li>Jam buka: 09:00 - 18:00</li>
+            <li><a href="#tentang" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Tentang Kami</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lingkungan, Sosial, dan Tata Kelola</a></li>
+            <li><a href="#berita" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Berita &amp; Pengumuman</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Karir MNC Bank</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Aktivitas Bisnis</a></li>
+            <li><a href="#kontak" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Kontak Kami</a></li>
+            <li><a href="https://mncgroup.com/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">MNC Group</a></li>
           </ul>
         </div>
+
+        <!-- Hubungan Investor -->
         <div>
-          <h2 class="mb-5 text-xl font-bold">Media Sosial</h2>
-          <ul class="flex flex-wrap items-center gap-3 text-[15px]">
-            <li><a href="#" class="rounded border border-white/30 px-3 py-1.5 hover:border-[#f2a93b] hover:text-[#f2a93b]">Instagram</a></li>
-            <li><a href="#" class="rounded border border-white/30 px-3 py-1.5 hover:border-[#f2a93b] hover:text-[#f2a93b]">TikTok</a></li>
-            <li><a href="#" class="rounded border border-white/30 px-3 py-1.5 hover:border-[#f2a93b] hover:text-[#f2a93b]">YouTube</a></li>
+          <h2 class="mb-6 text-lg font-bold">Hubungan Investor</h2>
+          <ul class="space-y-4 text-[15px] text-slate-200">
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Informasi Investor</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Laporan Tahunan</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Laporan Keuangan</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Ikhtisar Keuangan</a></li>
+            <li><a href="https://mncbank.co.id/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lembaga Penunjang</a></li>
           </ul>
+        </div>
+
+        <!-- Download, sosial media, member of -->
+        <div>
+          <h2 class="mb-6 text-xl font-bold">Download MotionBank</h2>
+          <img src="images/bebas.jpeg" alt="Kode QR untuk mengunduh aplikasi MotionBank" class="mb-6 h-24 w-24 rounded bg-white object-contain">
+          <div class="mb-8 flex flex-col items-start gap-3">
+            <a href="https://play.google.com/store/apps/details?id=com.mnc.mbanking" class="rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <img src="images/google-play.webp" alt="Dapatkan di Google Play" class="h-10 w-auto">
+            </a>
+            <a href="https://apps.apple.com/id/app/motionbank/id1506555741" class="rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <img src="images/beauty.jpeg" alt="Unduh di App Store" class="h-10 w-auto">
+            </a>
+          </div>
+
+          <h2 class="mb-5 text-xl font-bold">Social Media</h2>
+          <ul class="mb-8 flex items-center gap-5">
+            <li><a href="https://www.instagram.com/officialmncbank/" aria-label="Instagram MNC Bank" class="block rounded opacity-80 transition hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"><img src="images/instagram-fill.82520480.svg" alt="" class="h-6 w-6 brightness-0 invert"></a></li>
+            <li><a href="https://www.facebook.com/mncbankcoid" aria-label="Facebook MNC Bank" class="block rounded opacity-80 transition hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"><img src="images/facebook-circle-fill.be3bf802.svg" alt="" class="h-6 w-6 brightness-0 invert"></a></li>
+            <li><a href="https://www.linkedin.com/company/pt-bank-mnc-international-tbk-mnc-bank/" aria-label="LinkedIn MNC Bank" class="block rounded opacity-80 transition hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"><img src="images/linkedin-box-fill.4f3c6c90.svg" alt="" class="h-6 w-6 brightness-0 invert"></a></li>
+            <li><a href="https://x.com/mncbank" aria-label="X MNC Bank" class="block rounded opacity-80 transition hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"><img src="images/twitter-x-fill.f6b8d43e.svg" alt="" class="h-6 w-6 brightness-0 invert"></a></li>
+            <li>
+              <a href="https://www.youtube.com/@officialmncbank" aria-label="YouTube MNC Bank" class="block rounded text-white opacity-80 transition hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.27 5 12 5 12 5s-6.27 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2C2 8.78 2 12 2 12s0 3.22.4 4.8a2.5 2.5 0 0 0 1.76 1.77C5.73 19 12 19 12 19s6.27 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77C22 15.22 22 12 22 12s0-3.22-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></svg>
+              </a>
+            </li>
+          </ul>
+
+          <div class="flex items-center gap-3">
+            <span class="font-medium">Member Of</span>
+            <a href="https://mncgroup.com/" class="rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <img src="images/mnc-group-logo.936dde9e.webp" alt="MNC Group" class="h-10 w-auto">
+            </a>
+          </div>
         </div>
       </div>
 
-      <div class="border-t border-white/15 pt-8">
-        <p class="text-sm text-slate-400">Copyright © 2026 Rxyzsancta Studio. Hak cipta dilindungi.</p>
+      <!-- Baris bawah: hak cipta dan tautan -->
+      <div class="flex flex-col gap-4 border-t border-white/15 pt-8 md:flex-row md:items-end md:justify-between">
+        <div class="max-w-xl text-sm leading-relaxed text-slate-400">
+          <p>Copyright © Hak Cipta 2026</p>
+          <p>PT. Bank MNC Internasional Tbk. Berizin dan Diawasi oleh Otoritas Jasa Keuangan serta merupakan peserta penjaminan lembaga penjamin simpanan.</p>
+          <p class="mt-2 text-xs">Halaman ini adalah proyek latihan kuliah, bukan situs resmi.</p>
+        </div>
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a href="https://mncbank.co.id/sitemap" class="underline hover:text-[#e0a82e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Sitemap</a></li>
+          <li><a href="https://mncbank.co.id/kebijakan-privasi" class="underline hover:text-[#e0a82e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Kebijakan Privasi</a></li>
+          <li><a href="https://mncbank.co.id/syarat-ketentuan" class="underline hover:text-[#e0a82e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Syarat &amp; Ketentuan</a></li>
+        </ul>
       </div>
     </div>
   </footer>
 
   <!-- Tombol WhatsApp melayang -->
-  <div class="fixed bottom-24 right-4 z-50 flex flex-col items-end gap-3">
-    <div id="wa-popup" hidden class="w-64 rounded-2xl bg-white p-4 shadow-xl ring-1 ring-black/10">
+  <div class="fixed bottom-24 right-0 z-50 flex flex-col items-end gap-3">
+
+    <!-- Kotak "Chat with us" (muncul saat tombol diklik) -->
+    <div id="wa-popup" hidden class="mr-4 w-64 rounded-2xl bg-white p-4 shadow-xl ring-1 ring-black/10">
       <p class="mb-3 text-lg font-semibold text-slate-900">Chat with us</p>
-      <a href="https://wa.me/6282150638049" target="_blank" rel="noopener" class="block rounded-lg bg-[#25d366] px-4 py-2.5 text-center font-semibold text-white hover:bg-[#1ebe5a]">Mulai chat WhatsApp</a>
+      <a href="https://wa.me/628888888888" target="_blank" rel="noopener"
+         class="flex items-center justify-center gap-2 rounded-lg bg-[#0f7a40] px-4 py-2.5 font-semibold text-white transition hover:bg-[#0b6234] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">
+        <img src="images/whatsapp.6808a2a8.svg" alt="" class="h-5 w-5 brightness-0 invert">
+        Mulai chat WhatsApp
+      </a>
     </div>
+
+    <!-- Tombol -->
     <button id="wa-btn" type="button" aria-expanded="false" aria-controls="wa-popup" aria-label="Chat with us lewat WhatsApp"
-            class="relative flex h-16 w-16 items-center justify-center overflow-hidden rounded-full bg-[#25d366] text-sm font-bold text-white shadow-lg ring-4 ring-white transition hover:scale-105">
-      <span id="wa-fallback">WA</span>
-      <img id="wa-img" alt="" hidden class="absolute inset-0 h-full w-full object-cover">
+            class="flex h-14 w-16 items-center justify-center rounded-l-full border-4 border-r-0 border-white bg-[#128c4a] shadow-lg transition hover:bg-[#0f7a40] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">
+      <img src="images/whatsapp.6808a2a8.svg" alt="" class="h-7 w-7 brightness-0 invert">
     </button>
   </div>
 
   <script>
-    const rupiah = v => 'Rp ' + v.toLocaleString('id-ID', { maximumFractionDigits: 0 });
-    const ikonKamera = '<svg class="mb-4 h-14 w-14 text-[#1f4fd8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
-
-    const IMAGES = {
-
-      slideWedding1:    'images/wedding.jfif',
-      slideWedding2:    'images/wedding2.jfif',
-      slideWedding3:    'images/wedding.jfif',
-      slidePrewedding1: 'images/prewedding1.png',
-      slidePrewedding2: 'images/prewedding2.png',
-      slidePotret1:     'images/Family.png',
-      slidePotret2:     'images/family2.png',
-      slideProduk1:     'images/product1.png',
-      slideProduk2:     'images/product2.png',
-
-      logo:   'images/RCx-logo-utama.png',
-
-      // Logo tombol WhatsApp melayang
-      wa:     'images/logo.wa.jfif',
-
-      // Latar besar di bagian atas
-      heroWedding:    'images/Elegant Our Wedding Floral Stage.png',
-      heroPrewedding: 'images/prewedding.png',
-      heroPotret:     'images/Warm Family.png',
-      heroProduk:     'images/Product.png',
-
-      // Kartu "Temukan Sesi Foto Anda"
-      layananWedding:    'images/wedding.jfif',
-      layananPrewedding: 'images/prewedding1.png',
-      layananPotret:     'images/Family.png',
-      layananProduk:     'images/product1.png',
-
-      // Galeri (persegi 1:1)
-      galeri1: 'images/photo1.jpeg',
-      galeri2: 'images/photo2.jpeg',
-      galeri3: 'images/photo3.jpeg',
-      galeri4: 'images/photo4.jpeg',
-
-      // Bagian "Mengapa Memilih"
-      studio: 'images/RCx-versi-gelap.png',
-
-      // Tips Sebelum Foto
-      tips1: 'images/tips-1.svg',
-      tips2: 'images/tips-2.svg',
-      tips3: 'images/tips-3.svg'
-    };
-
-    // ===== DATA: ubah teks dan harga di sini =====
+    // Data produk. Tiap produk punya label, judul besar, background hero, dan foto promo.
     const produk = [
-      { title: 'Wedding', images: IMAGES.heroWedding, judul: 'Abadikan hari bahagia Anda dengan foto yang tak lekang waktu.',
-        bg: 'linear-gradient(135deg, #0b1f33 0%, #1f4fd8 100%)',
-        slides: [
-          { images: IMAGES.slideWedding1, label: 'Cocok untuk', judul: 'Akad, resepsi, dan acara keluarga', isi: 'Fotografer mendampingi setiap momen penting dari awal sampai akhir acara.' },
-          { images: IMAGES.slideWedding2, label: 'Yang Anda terima', judul: 'Foto terpilih yang sudah diedit', isi: 'Seluruh foto terbaik dikoreksi warna dan dikirim dalam bentuk digital.' },
-          { images: IMAGES.slideWedding3, label: 'Tambahan', judul: 'Album cetak dan video highlight', isi: 'Bisa dipesan sebagai layanan tambahan.' }
-        ] },
-      { title: 'Prewedding', images: IMAGES.heroPrewedding, judul: 'Sesi foto santai untuk Anda dan pasangan.',
-        bg: 'linear-gradient(135deg, #0b1f33 0%, #12306b 55%, #2b6fd9 100%)',
-        slides: [
-          { images: IMAGES.slidePrewedding1, label: 'Cocok untuk', judul: 'Pasangan yang akan menikah', isi: 'Foto di dalam studio maupun di lokasi pilihan Anda.' },
-          { images: IMAGES.slidePrewedding2, label: 'Arahan gaya', judul: 'Tidak perlu pengalaman berpose', isi: 'Fotografer memandu pose dan ekspresi agar hasilnya natural.' }
-        ] },
-      { title: 'Potret & Keluarga', images: IMAGES.heroPotret, judul: 'Foto potret dan keluarga dengan pencahayaan studio.',
-        bg: 'linear-gradient(135deg, #071428 0%, #163aa6 100%)',
-        slides: [
-          { images: IMAGES.slidePotret1, label: 'Cocok untuk', judul: 'Foto pribadi, profesional, dan keluarga', isi: 'Pilih latar polos atau latar bertema yang tersedia di studio.' },
-          { images: IMAGES.slidePotret2, label: 'Hasil akhir', judul: 'Foto siap cetak dan siap unggah', isi: 'Tersedia versi digital dan ukuran cetak sesuai pilihan Anda.' }
-        ] },
-      { title: 'Foto Produk', images: IMAGES.heroProduk, judul: 'Foto produk bersih dan menarik untuk jualan online.',
-        bg: 'linear-gradient(135deg, #0b1f33 0%, #1b4468 60%, #1f4fd8 100%)',
-        slides: [
-          { images: IMAGES.slideProduk1, label: 'Cocok untuk', judul: 'Toko online dan katalog', isi: 'Produk difoto dari beberapa sudut dengan latar putih atau bergaya.' },
-          { images: IMAGES.slideProduk2, label: 'Hasil akhir', judul: 'Siap diunggah ke marketplace', isi: 'Ukuran dan format disesuaikan dengan kebutuhan platform Anda.' }
-        ] }
-    ];
-
-    const layanan = [
-      { images: 'layananWedding', nama: 'Foto Wedding',      isi: 'Dokumentasi akad dan resepsi dari awal sampai akhir.' },
-      { images: 'layananPrewedding', nama: 'Foto Prewedding',   isi: 'Sesi berdua di studio atau lokasi pilihan Anda.' },
-      { images: 'layananPotret', nama: 'Potret & Keluarga', isi: 'Foto pribadi dan keluarga dengan pencahayaan studio.' },
-      { images: 'layananProduk', nama: 'Foto Produk',       isi: 'Foto produk yang bersih untuk toko online dan katalog.' }
-    ];
-
-    const galeri = [
-      { images: 'galeri1', alt: 'Kolase foto anak kecil berlari di lapangan rumput hijau', nama: 'Petualangan Si Kecil' },
-      { images: 'galeri2', alt: 'Anak kecil berlari di hamparan rumput hijau', nama: 'Berlari di Padang Hijau' },
-      { images: 'galeri3', alt: 'Pemandangan laut dengan pulau di bawah langit berawan', nama: 'Tepi Laut yang Tenang' },
-      { images: 'galeri4', alt: 'Taman rindang dengan pohon dan hamparan rumput', nama: 'Sudut Taman yang Teduh' }
-    ];
-
-    const alasan = [
-      { t: 'Pencahayaan Studio', i: 'Lampu dan latar disiapkan agar hasil foto bersih dan merata.' },
-      { t: 'Arahan Pose', i: 'Fotografer memandu Anda sehingga tidak perlu canggung di depan kamera.' },
-      { t: 'Hasil Tepat Waktu', i: 'Jadwal pengiriman foto disepakati di awal.' },
-      { t: 'Foto Diedit Rapi', i: 'Warna dan kecerahan dikoreksi sebelum foto dikirim.' }
-    ];
-
-    const artikel = [
-      { images: 'tips1', alt: 'Ilustrasi pilihan warna pakaian', judul: 'Cara Memilih Warna Pakaian agar Tampil Menawan di Foto' },
-      { images: 'tips2', alt: 'Ilustrasi matahari terbenam', judul: 'Golden Hour: Waktu Terbaik untuk Foto di Luar Ruangan' },
-      { images: 'tips3', alt: 'Ilustrasi lensa kamera', judul: 'Daftar Barang yang Perlu Dibawa ke Studio' }
-    ];
-
-    const faq = [
-      { t: 'Berapa lama foto selesai diedit?', j: 'Tergantung paket yang dipilih. Estimasi waktu kami sampaikan saat pemesanan. Kurang lebih waktu pengeditan selama 3 sampai 6 hari.' },
-      { t: 'Apakah saya boleh membawa properti sendiri?', j: 'Boleh. Kabari kami sebelum sesi agar tempatnya bisa disiapkan.' },
-      { t: 'Apakah bisa foto di luar studio?', j: 'Bisa, dengan biaya transport dan waktu tambahan. Budget akan dibicarakan kembali.' },
-      { t: 'Bagaimana cara pembayarannya?', j: 'Kami menerima pembayaran melalui transfer bank atau dompet digital, dan bisa juga melalui metode pembayaran lainnya. Uang muka 50% diperlukan untuk mengkonfirmasi pemesanan.' }
-    ];
-
-    // HARGA (Rupiah)
-    const paket = [
-      { nama: 'Foto Produk',       harga: 500000,   durasi: '1 jam',  jam: 1 },
-      { nama: 'Potret & Keluarga', harga: 75000,    durasi: '2 jam',  jam: 2 },
-      { nama: 'Prewedding',        harga: 250000,   durasi: '4 jam',  jam: 4 },
-      { nama: 'Wedding',           harga: 1500000,  durasi: '8 jam',  jam: 8 }
-    ];
-    const biayaJamTambahan = 300000;   // per jam di atas durasi paket
-    const addon = [
-      { id: 'album',  nama: 'Album cetak',        harga: 650000 },
-      { id: 'video',  nama: 'Video highlight',    harga: 1500000 },
-      { id: 'makeup', nama: 'Makeup artist',      harga: 1000000 },
-      { id: 'drone',  nama: 'Foto udara (drone)', harga: 800000 }
-    ];
-
-    // ===== Isi bagian yang berulang =====
-    document.getElementById('isi-layanan').innerHTML = layanan.map(l =>
-      `<article class="rounded-2xl bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:bg-[#eef3ff] hover:shadow-lg">
-         <img data-images="${l.images}" alt="${l.nama}" class="mb-4 aspect-[4/3] w-full rounded-xl object-cover">
-         <h3 class="mb-2 text-xl font-semibold text-[#0b1f33]">${l.nama}</h3>
-         <p class="mb-4 text-slate-600">${l.isi}</p>
-         <a href="#kontak" class="font-semibold text-[#1f4fd8] hover:underline">Lihat Selengkapnya →</a>
-       </article>`).join('');
-
-    document.getElementById('isi-galeri').innerHTML = galeri.map(g =>
-      `<article class="group flex flex-col">
-         <a href="#kontak" class="block overflow-hidden rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f2a93b]">
-           <img data-images="${g.images}" alt="${g.alt}" class="aspect-square w-full object-cover transition duration-300 group-hover:scale-105">
-         </a>
-         <h3 class="mt-6 min-h-[3.5rem] text-lg font-bold uppercase leading-snug">${g.nama}</h3>
-         <a href="#kontak" class="mt-3 font-semibold text-[#f2a93b] hover:underline">Lihat Selengkapnya →</a>
-       </article>`).join('');
-
-    document.getElementById('isi-alasan').innerHTML = alasan.map(a =>
-      `<article class="rounded-2xl p-6 text-center">
-         ${ikonKamera.replace('mb-4', 'mx-auto mb-5')}
-         <h3 class="mb-3 text-xl font-medium text-slate-900">${a.t}</h3>
-         <p class="text-slate-600">${a.i}</p>
-       </article>`).join('');
-
-    document.getElementById('isi-artikel').innerHTML = artikel.map(a =>
-      `<article class="flex flex-col overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm transition hover:shadow-lg">
-         <img data-images="${a.images}" alt="${a.alt}" class="aspect-[16/9] w-full rounded-xl object-cover">
-         <div class="flex grow flex-col p-5 pt-8">
-           <h3 class="mb-4 text-lg leading-relaxed text-[#0b1f33] xl:text-xl">${a.judul}</h3>
-           <a href="#artikel" class="mt-auto self-start font-semibold text-[#1f4fd8] hover:underline">Lihat Selengkapnya →</a>
-         </div>
-       </article>`).join('');
-
-    document.getElementById('isi-faq').innerHTML = faq.map(q =>
-      `<details class="group rounded-xl border border-slate-100 bg-white p-6 shadow-sm">
-         <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-medium text-[#0b1f33]">
-           ${q.t}<span class="text-2xl text-[#1f4fd8] transition group-open:rotate-45" aria-hidden="true">+</span>
-         </summary>
-         <p class="mt-4 text-slate-600">${q.j}</p>
-       </details>`).join('');
-
-    const sel = 'border border-slate-200 px-4 py-3';
-    document.getElementById('isi-paket').innerHTML = paket.map(k =>
-      `<tr><th scope="row" class="${sel} text-slate-900">${k.nama}</th><td class="${sel}">${rupiah(k.harga)}</td><td class="${sel}">${k.durasi}</td></tr>`).join('');
-    document.getElementById('isi-addon').innerHTML = addon.map(a =>
-      `<tr><th scope="row" class="${sel} text-slate-900">${a.nama}</th><td class="${sel}">${rupiah(a.harga)}</td></tr>`).join('');
-
-    // ===== Pasang foto =====
-    // Bila foto belum ada, tampil kotak penanda berisi nama file yang dibutuhkan.
-    function penanda(path) {
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><rect width="800" height="600" fill="#e2e8f0"/><rect x="20" y="20" width="760" height="560" fill="none" stroke="#64748b" stroke-width="4" stroke-dasharray="16 12"/><g font-family="sans-serif" text-anchor="middle" fill="#334155"><text x="400" y="285" font-size="40">Masukkan foto:</text><text x="400" y="345" font-size="40" font-weight="bold">${path}</text></g></svg>`;
-      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-    }
-    document.querySelectorAll('img[data-images]').forEach(img => {
-      const path = IMAGES[img.dataset.images];
-      if (img.hasAttribute('data-logo')) {
-        // Logo: ganti ikon kamera hanya jika file logo berhasil dimuat
-        img.onload = () => { img.previousElementSibling.style.display = 'none'; img.hidden = false; };
-      } else {
-        img.onerror = () => { img.onerror = null; img.src = penanda(path); };
+      {
+        title: 'Tabungan Dahsyat',
+        judul: 'Hadir dengan Hadiah yang Dahsyat!',
+        bg: 'images/photo1.jpeg',
+        imgs: [
+          { src: 'images/kurma.jpeg',   alt: 'Promo Tabungan Dahsyat holiday' },
+          { src: 'images/karamel.jpeg', alt: 'Promo Tabungan Dahsyat cashback' }
+        ]
+      },
+      {
+        title: 'Tabungan Motion Bonus',
+        judul: 'Motion Bonus Tabungan Digital MNC Bank',
+        bg: 'images/photo2.jpeg',
+        imgs: [
+          { src: 'images/kopi.jpeg', alt: 'Promo Tabungan Motion Bonus berhadiah 3 miliar' },
+          { src: 'images/rindang.jpeg',   alt: 'Promo Tabungan Motion Bonus' },
+          { src: 'images/photo4.jpeg',   alt: 'Promo Tabungan Motion Valas' }
+        ]
+      },
+      {
+        title: 'Kartu Kredit',
+        judul: 'Kemudahan Bertransaksi untuk Setiap Kebutuhan Anda.',
+        bg: 'images/photo3.jpeg',
+        imgs: [
+          { src: 'images/kupu.jpeg', alt: 'Promo Kartu Kredit cashback 350 ribu' },
+          { src: 'images/rindang.jpeg',   alt: 'Promo Kartu Kredit 1.000 poin' }
+        ]
+      },
+      {
+        title: 'Tabungan Pensiun Motion',
+        judul: 'Persiapan Hari Esok yang Lebih Tenang',
+        bg: 'images/photo4.jpeg',
+        imgs: [
+          { src: 'images/merah.jpeg', alt: 'Promo Tabungan Pensiun Motion' }
+        ]
       }
-      img.src = path;
-    });
+    ];
+    let p = 0; // produk yang aktif
+    let f = 0; // foto yang aktif di dalam produk
 
-    // ===== Logo tombol WhatsApp =====
-    // Jika file logo berhasil dimuat, tampilkan gambar. Jika gagal, tetap tampil tulisan "WA".
-    const waImg = document.getElementById('wa-img'), waFallback = document.getElementById('wa-fallback');
-    waImg.onload = () => { waImg.hidden = false; waFallback.hidden = true; };
-    waImg.onerror = () => { waImg.hidden = true; waFallback.hidden = false; };
-    waImg.src = IMAGES.wa;
+    const slideImg = document.getElementById('slide-img');
+    const pill = document.getElementById('pill');
+    const judul = document.getElementById('judul');
+    const dotsBox = document.getElementById('dots');
+    const prevBtn = document.getElementById('prev');
+    const nextBtn = document.getElementById('next');
+    const produkBtns = document.querySelectorAll('#menu-produk button');
+    const heroBg = document.getElementById('hero-bg');
 
-    // ===== Slider hero =====
-    let p = 0, f = 0;
-    const pill = document.getElementById('pill'), judul = document.getElementById('judul');
-    const sLabel = document.getElementById('slide-label'), sJudul = document.getElementById('slide-judul'), sIsi = document.getElementById('slide-isi');
-    const sImages = document.getElementById('slide-images');
-    const dotsBox = document.getElementById('dots'), prevBtn = document.getElementById('prev'), nextBtn = document.getElementById('next');
-    const heroBg = document.getElementById('hero-bg'), menuProduk = document.getElementById('menu-produk');
+    // Muat semua background lebih dulu supaya pergantian mulus
+    produk.forEach(item => { const im = new Image(); im.src = item.bg; });
 
-    menuProduk.innerHTML = produk.map(x =>
-      `<li><button type="button" class="w-full rounded-2xl border border-white/10 px-4 py-4 text-left text-base font-semibold backdrop-blur transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:text-lg">${x.title}</button></li>`).join('');
-    const produkBtns = menuProduk.querySelectorAll('button');
-
-    let bgAktif = null, bgTimer = null;
-    function gantiBackground(nilai) {
-      if (nilai === bgAktif) return;
+    // Ganti background hero dengan efek fade
+    let bgAktif = null;
+    let bgTimer = null;
+    function gantiBackground(src) {
+      if (src === bgAktif) return;            // tidak berubah saat hanya geser foto
       const pertama = bgAktif === null;
-      bgAktif = nilai;
+      bgAktif = src;
       clearTimeout(bgTimer);
-      if (pertama) { heroBg.style.background = nilai; return; }
-      heroBg.style.opacity = 0;
-      bgTimer = setTimeout(() => { heroBg.style.background = nilai; heroBg.style.opacity = 1; }, 300);
+      if (pertama) {
+        heroBg.style.backgroundImage = `url('${src}')`;
+        return;
+      }
+      heroBg.style.opacity = 0;               // fade out
+      bgTimer = setTimeout(() => {
+        heroBg.style.backgroundImage = `url('${src}')`;
+        heroBg.style.opacity = 1;             // fade in
+      }, 300);
     }
 
     function render() {
-      const item = produk[p], s = item.slides[f];
+      const item = produk[p];
+      const foto = item.imgs[f];
+      slideImg.src = foto.src;
+      slideImg.alt = foto.alt;
       pill.textContent = item.title;
       judul.textContent = item.judul;
-      sLabel.textContent = s.label; sJudul.textContent = s.judul; sIsi.textContent = s.isi;
-      sImages.alt = s.judul;
-      if (sImages.dataset.path !== s.images) {
-        sImages.dataset.path = s.images;
-        sImages.onerror = () => { sImages.onerror = null; sImages.src = penanda(s.images); };
-        sImages.src = s.images;
-      }
-      gantiBackground(item.siap ? `linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), url("${item.images}") center / cover no-repeat` : item.bg);
-      produkBtns.forEach((b, i) => {
-        const aktif = i === p;
+      gantiBackground(item.bg);
+
+      // Tombol produk di kanan
+      produkBtns.forEach((b, idx) => {
+        const aktif = idx === p;
         b.setAttribute('aria-pressed', aktif);
-        b.classList.toggle('bg-[#1f4fd8]', aktif);
-        b.classList.toggle('bg-black/30', !aktif);
-        b.classList.toggle('hover:bg-white/15', !aktif);
+        b.className = b.className.replace(/\bbg-\S+|\bfrom-\S+|\bto-\S+/g, '').trim();
+        b.classList.add(...(aktif
+          ? ['bg-gradient-to-br', 'from-[#2f6fd6]', 'to-[#1b4fa3]']
+          : ['bg-black/30', 'hover:bg-white/15']));
       });
-      const banyak = item.slides.length > 1;
+
+      // Panah dan titik hanya muncul kalau produk punya lebih dari 1 foto
+      const banyak = item.imgs.length > 1;
       prevBtn.classList.toggle('hidden', !banyak);
       nextBtn.classList.toggle('hidden', !banyak);
       dotsBox.innerHTML = '';
-      if (banyak) item.slides.forEach((_, i) => {
-        const d = document.createElement('button');
-        d.type = 'button';
-        d.setAttribute('aria-label', 'Tampilkan slide ' + (i + 1));
-        d.className = 'h-2 rounded-full transition-all ' + (i === f ? 'w-6 bg-[#f2a93b]' : 'w-2 bg-white/60 hover:bg-white');
-        d.addEventListener('click', () => { f = i; render(); });
-        dotsBox.appendChild(d);
-      });
+      if (banyak) {
+        item.imgs.forEach((_, i) => {
+          const d = document.createElement('button');
+          d.type = 'button';
+          d.setAttribute('aria-label', 'Tampilkan foto ' + (i + 1));
+          d.className = 'h-2 rounded-full transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ' +
+            (i === f ? 'w-6 bg-[#e8a317]' : 'w-2 bg-white/60 hover:bg-white');
+          d.addEventListener('click', () => { f = i; render(); });
+          dotsBox.appendChild(d);
+        });
+      }
     }
-    prevBtn.addEventListener('click', () => { f = (f - 1 + produk[p].slides.length) % produk[p].slides.length; render(); });
-    nextBtn.addEventListener('click', () => { f = (f + 1) % produk[p].slides.length; render(); });
-    produkBtns.forEach((b, i) => b.addEventListener('click', () => { p = i; f = 0; render(); }));
+
+    prevBtn.addEventListener('click', () => { f = (f - 1 + produk[p].imgs.length) % produk[p].imgs.length; render(); });
+    nextBtn.addEventListener('click', () => { f = (f + 1) % produk[p].imgs.length; render(); });
+    produkBtns.forEach((b, idx) => b.addEventListener('click', () => { p = idx; f = 0; render(); }));
     render();
 
-    // Latar hero memakai foto jika filenya ada; jika tidak, tetap warna gradasi
-    produk.forEach(item => {
-      const tes = new Image();
-      tes.onload = () => { item.siap = true; render(); };
-      tes.src = item.images;
+    // Tombol WhatsApp: buka dan tutup kotak "Chat with us"
+    const waBtn = document.getElementById('wa-btn');
+    const waPopup = document.getElementById('wa-popup');
+    function toggleWa(buka) {
+      waPopup.hidden = !buka;
+      waBtn.setAttribute('aria-expanded', buka);
+    }
+    waBtn.addEventListener('click', () => toggleWa(waPopup.hidden));
+    document.addEventListener('click', e => {
+      if (!e.target.closest('#wa-btn, #wa-popup')) toggleWa(false);   // klik di luar menutup
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') toggleWa(false);                        // tombol Esc menutup
     });
 
-    // ===== Menu mobile =====
-    const btnMenu = document.getElementById('btn-menu'), menuMobile = document.getElementById('menu-mobile');
+    // Menu mobile
+    const btnMenu = document.getElementById('btn-menu');
+    const menuMobile = document.getElementById('menu-mobile');
     btnMenu.addEventListener('click', () => {
       const buka = menuMobile.classList.toggle('hidden') === false;
       btnMenu.setAttribute('aria-expanded', buka);
@@ -583,51 +846,76 @@
       btnMenu.setAttribute('aria-expanded', 'false');
     }));
 
-    // ===== Tab paket / layanan tambahan =====
+    // Tab kurs dan suku bunga
     const tabs = [
-      { tab: document.getElementById('tab-paket'), panel: document.getElementById('panel-paket') },
-      { tab: document.getElementById('tab-addon'), panel: document.getElementById('panel-addon') }
+      { tab: document.getElementById('tab-kurs'),  panel: document.getElementById('panel-kurs') },
+      { tab: document.getElementById('tab-bunga'), panel: document.getElementById('panel-bunga') }
     ];
-    tabs.forEach(t => t.tab.addEventListener('click', () => tabs.forEach(x => {
-      const aktif = x === t;
-      x.tab.setAttribute('aria-selected', aktif);
-      x.panel.hidden = !aktif;
-    })));
+    tabs.forEach(t => t.tab.addEventListener('click', () => {
+      tabs.forEach(x => {
+        const aktif = x === t;
+        x.tab.setAttribute('aria-selected', aktif);
+        x.panel.hidden = !aktif;
+      });
+    }));
 
-    // ===== Kalkulator sesi foto =====
-    const pilihPaket = document.getElementById('paket'), jam = document.getElementById('jam');
-    const daftarAddon = document.getElementById('daftar-addon'), hasil = document.getElementById('hasil');
-    paket.forEach((k, i) => pilihPaket.add(new Option(k.nama, i)));
-    daftarAddon.innerHTML = addon.map(a =>
-      `<label class="flex items-center gap-3 rounded-lg border border-slate-200 px-3 py-2.5">
-         <input type="checkbox" value="${a.id}" class="h-5 w-5 accent-[#1f4fd8]">
-         <span class="grow">${a.nama}</span><span class="text-sm text-slate-500">${rupiah(a.harga)}</span>
-       </label>`).join('');
+    // Kalkulator kurs
+    // Data contoh (statis), nilai dalam Rupiah per 1 unit mata uang
+    const kurs = [
+      { kode: 'USD', beli: 18050,    jual: 18450 },
+      { kode: 'SGD', beli: 13977.08, jual: 14310.09 },
+      { kode: 'EUR', beli: 19779.19, jual: 20256.26 },
+      { kode: 'AUD', beli: 11970.76, jual: 12261.87 },
+      { kode: 'JPY', beli: 113.26,   jual: 115.94 },
+      { kode: 'CNY', beli: 2709.72,  jual: 2770.64 }
+    ];
+
+    const nominal = document.getElementById('nominal');
+    const dari = document.getElementById('dari');
+    const ke = document.getElementById('ke');
+    const hasil = document.getElementById('hasil');
+    const rupiah = v => 'Rp ' + v.toLocaleString('id-ID', { maximumFractionDigits: 2 });
+    const sel = 'border border-slate-200 px-4 py-3 sm:px-4';
+
+    // Isi tabel
+    document.getElementById('isi-kurs').innerHTML = kurs.map(k =>
+      `<tr><th scope="row" class="${sel} text-slate-900">${k.kode}</th><td class="${sel}">${rupiah(k.beli)}</td><td class="${sel}">${rupiah(k.jual)}</td></tr>`
+    ).join('');
+
+    // Isi pilihan mata uang
+    ['IDR', ...kurs.map(k => k.kode)].forEach(kode => {
+      dari.add(new Option(kode, kode));
+      ke.add(new Option(kode, kode));
+    });
 
     function reset() {
-      pilihPaket.value = '0';
-      jam.value = '';
-      daftarAddon.querySelectorAll('input').forEach(c => { c.checked = false; });
+      nominal.value = '';
+      dari.value = 'IDR';
+      ke.value = 'USD';
       hasil.textContent = 'Rp 0';
     }
+
+    // Bank membeli valas dari nasabah (BUY) dan menjual valas ke nasabah (SELL)
     function hitung() {
-      const k = paket[pilihPaket.value];
-      let tambahan = parseInt(jam.value, 10);
-      if (isNaN(tambahan) || tambahan < 0) tambahan = 0;
-      let total = k.harga + tambahan * biayaJamTambahan;
-      daftarAddon.querySelectorAll('input:checked').forEach(c => { total += addon.find(a => a.id === c.value).harga; });
-      hasil.textContent = rupiah(total);
+      const n = parseFloat(nominal.value);
+      if (isNaN(n) || n < 0) { hasil.textContent = 'Rp 0'; return; }
+      let nilai = n;
+      if (dari.value !== ke.value) {
+        if (dari.value !== 'IDR') nilai *= kurs.find(k => k.kode === dari.value).beli;
+        if (ke.value !== 'IDR') nilai /= kurs.find(k => k.kode === ke.value).jual;
+      }
+      hasil.textContent = ke.value === 'IDR'
+        ? rupiah(nilai)
+        : ke.value + ' ' + nilai.toLocaleString('id-ID', { maximumFractionDigits: 2 });
     }
+
     document.getElementById('hitung').addEventListener('click', hitung);
     document.getElementById('reset').addEventListener('click', reset);
+    document.getElementById('tukar').addEventListener('click', () => {
+      [dari.value, ke.value] = [ke.value, dari.value];
+      hitung();
+    });
     reset();
-
-    // ===== Tombol WhatsApp =====
-    const waBtn = document.getElementById('wa-btn'), waPopup = document.getElementById('wa-popup');
-    function toggleWa(buka) { waPopup.hidden = !buka; waBtn.setAttribute('aria-expanded', buka); }
-    waBtn.addEventListener('click', () => toggleWa(waPopup.hidden));
-    document.addEventListener('click', e => { if (!e.target.closest('#wa-btn, #wa-popup')) toggleWa(false); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') toggleWa(false); });
   </script>
 </body>
 </html>

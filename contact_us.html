@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact Us | MNC Bank Final Project</title>
-  <meta name="description" content="Formulir pendaftaran mahasiswa (demonstrasi) dengan validasi JavaScript.">
+  <meta name="description" content="Student registration form (demonstration) with JavaScript validation.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,120 +14,163 @@
 
   <a href="#konten" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:text-[#0b2a5e]">Lewati ke konten</a>
 
-  <!-- HEADER -->
+  <!-- ===================== HEADER ===================== -->
   <header class="sticky top-0 z-40 bg-white shadow-sm">
+    <input id="menu-toggle" type="checkbox" class="peer sr-only" aria-label="Buka atau tutup menu">
+
     <div class="mx-auto flex h-[84px] max-w-[1606px] items-center justify-between gap-4 px-4 xl:h-[96px] xl:px-8">
       <a href="index.html" class="shrink-0 rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">
         <img src="images/logo MNC.Bank.jfif" alt="Logo MNC Bank" class="h-10 w-auto sm:h-11 xl:h-[48px]">
       </a>
+
       <nav aria-label="Navigasi utama" class="hidden xl:block">
         <ul class="flex items-center gap-5 text-[15px] font-medium 2xl:gap-7 2xl:text-base">
-          <li><a href="index.html#kebutuhan" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Individu <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li><li><a href="index.html#promo" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Bisnis <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li><li><a href="index.html#motionbank" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Layanan Digital <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li><li><a href="index.html#tentang" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Tentang MNC Bank <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li><li><a href="index.html#kontak" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Hubungan Investor <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li>
+          <li><a href="index.html#kebutuhan" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410]">Individu <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li>
+          <li><a href="index.html#promo" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410]">Bisnis <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li>
+          <li><a href="index.html#motionbank" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410]">Layanan Digital <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li>
+          <li><a href="index.html#tentang" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410]">Tentang MNC Bank <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li>
+          <li><a href="index.html#kontak" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410]">Hubungan Investor <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></a></li>
+
           <li class="group relative">
-            <button type="button" aria-haspopup="true" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 transition hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Halaman Proyek <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></button>
-            <ul class="invisible absolute right-0 top-full z-50 w-48 rounded-xl bg-white py-2 text-[15px] opacity-0 shadow-lg transition duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100"><li><a href="biodata.html" class="block whitespace-nowrap px-4 py-2 transition hover:bg-[#f8f3e8] hover:text-[#8a6410] ">Biodata</a></li><li><a href="contact_us.html" class="block whitespace-nowrap px-4 py-2 transition hover:bg-[#f8f3e8] hover:text-[#8a6410] font-bold text-[#8a6410]">Contact Us</a></li><li><a href="posts.html" class="block whitespace-nowrap px-4 py-2 transition hover:bg-[#f8f3e8] hover:text-[#8a6410] ">Posts</a></li><li><a href="freepage.html" class="block whitespace-nowrap px-4 py-2 transition hover:bg-[#f8f3e8] hover:text-[#8a6410] ">Free Page</a></li></ul>
+            <button type="button" aria-haspopup="true" class="flex items-center gap-1.5 whitespace-nowrap rounded py-1 font-bold text-[#8a6410] transition hover:text-[#8a6410]">Halaman Proyek <svg class="h-3 w-3 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></button>
+            <ul class="invisible absolute right-0 top-full z-50 w-48 rounded-xl bg-white py-2 text-[15px] opacity-0 shadow-lg transition duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+              <li><a href="index.html" class="block whitespace-nowrap px-4 py-2 transition hover:bg-[#f8f3e8] hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Beranda</a></li>
+              <li><a href="biodata.html" class="block whitespace-nowrap px-4 py-2 transition hover:bg-[#f8f3e8] hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Biodata</a></li>
+              <li><a href="contact_us.html" aria-current="page" class="block whitespace-nowrap px-4 py-2 transition hover:bg-[#f8f3e8] hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Contact Us</a></li>
+              <li><a href="posts.html" class="block whitespace-nowrap px-4 py-2 transition hover:bg-[#f8f3e8] hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Posts</a></li>
+              <li><a href="freepage.html" class="block whitespace-nowrap px-4 py-2 transition hover:bg-[#f8f3e8] hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Free Page</a></li>
+            </ul>
           </li>
         </ul>
       </nav>
+
       <div class="flex shrink-0 items-center gap-3 2xl:gap-4">
         <span class="hidden items-center gap-1 text-[15px] font-semibold 2xl:flex" aria-label="Bahasa Indonesia">
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg> ID
         </span>
-        <button type="button" aria-label="Cari" class="hidden rounded p-1 transition hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e] 2xl:block">
+        <button type="button" aria-label="Cari" class="hidden rounded p-1 transition hover:text-[#8a6410] 2xl:block">
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         </button>
-        <a href="https://mncbank.co.id/" class="hidden h-11 items-center gap-2 whitespace-nowrap rounded-lg bg-[#8a6410] px-5 text-[15px] font-semibold text-white transition hover:bg-[#6f500d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e] md:flex xl:h-12 xl:text-base">e-biz
+        <a href="https://mncbank.co.id/" class="hidden h-11 items-center gap-2 whitespace-nowrap rounded-lg bg-[#8a6410] px-5 text-[15px] font-semibold text-white transition hover:bg-[#6f500d] active:scale-95 md:flex xl:h-12 xl:text-base">e-biz
           <svg class="h-3.5 w-3.5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg></a>
-        <a href="index.html#motionbank" class="flex h-11 items-center gap-2 whitespace-nowrap rounded-lg bg-[#0b2a5e] px-4 text-sm font-semibold text-white transition hover:bg-[#08204a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8a6410] sm:px-5 xl:h-12 xl:text-base">MotionBank
+        <a href="index.html#motionbank" class="flex h-11 items-center gap-2 whitespace-nowrap rounded-lg bg-[#0b2a5e] px-4 text-sm font-semibold text-white transition hover:bg-[#08204a] active:scale-95 sm:px-5 xl:h-12 xl:text-base">MotionBank
           <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg></a>
-        <button id="btn-menu" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Buka menu" class="rounded p-2 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e] xl:hidden">
-          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+
+        <label for="menu-toggle" class="cursor-pointer rounded p-2 transition hover:bg-slate-100 xl:hidden" aria-label="Menu">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </label>
       </div>
     </div>
-    <nav id="menu-mobile" aria-label="Navigasi seluler" class="hidden max-h-[75vh] overflow-y-auto border-t border-slate-200 bg-white xl:hidden">
-      <ul class="mx-auto max-w-[1560px] px-4 py-2 font-medium sm:px-6"><li><a href="index.html#kebutuhan" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Individu</a></li><li><a href="index.html#promo" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Bisnis</a></li><li><a href="index.html#motionbank" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Layanan Digital</a></li><li><a href="index.html#tentang" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Tentang MNC Bank</a></li><li><a href="index.html#kontak" class="block rounded py-3 hover:text-[#8a6410] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e]">Hubungan Investor</a></li><li class="mt-1 border-t border-slate-200 pt-2 text-xs font-semibold uppercase tracking-wider text-slate-500">Halaman Proyek</li><li><a href="biodata.html" class="block rounded py-3 hover:text-[#8a6410] ">Biodata</a></li><li><a href="contact_us.html" class="block rounded py-3 hover:text-[#8a6410] font-bold text-[#8a6410]">Contact Us</a></li><li><a href="posts.html" class="block rounded py-3 hover:text-[#8a6410] ">Posts</a></li><li><a href="freepage.html" class="block rounded py-3 hover:text-[#8a6410] ">Free Page</a></li></ul>
+
+    <nav id="menu-mobile" aria-label="Navigasi seluler" class="hidden max-h-[75vh] overflow-y-auto border-t border-slate-200 bg-white peer-checked:block xl:peer-checked:hidden">
+      <ul class="mx-auto max-w-[1560px] px-4 py-2 font-medium sm:px-6">
+        <li><a href="index.html#kebutuhan" class="block rounded py-3 hover:text-[#8a6410]">Individu</a></li>
+        <li><a href="index.html#promo" class="block rounded py-3 hover:text-[#8a6410]">Bisnis</a></li>
+        <li><a href="index.html#motionbank" class="block rounded py-3 hover:text-[#8a6410]">Layanan Digital</a></li>
+        <li><a href="index.html#tentang" class="block rounded py-3 hover:text-[#8a6410]">Tentang MNC Bank</a></li>
+        <li><a href="index.html#kontak" class="block rounded py-3 hover:text-[#8a6410]">Hubungan Investor</a></li>
+        <li class="mt-1 border-t border-slate-200 pt-2 text-xs font-semibold uppercase tracking-wider text-slate-500">Halaman Proyek</li>
+        <li><a href="index.html" class="block rounded py-3 hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Beranda</a></li>
+        <li><a href="biodata.html" class="block rounded py-3 hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Biodata</a></li>
+        <li><a href="contact_us.html" aria-current="page" class="block rounded py-3 hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Contact Us</a></li>
+        <li><a href="posts.html" class="block rounded py-3 hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Posts</a></li>
+        <li><a href="freepage.html" class="block rounded py-3 hover:text-[#8a6410] aria-[current=page]:font-bold aria-[current=page]:text-[#8a6410]">Free Page</a></li>
+      </ul>
     </nav>
   </header>
 
   <main id="konten">
-    <section class="bg-gradient-to-b from-[#0b2a5e] to-[#134b93] text-white"><div class="mx-auto max-w-6xl px-4 py-12 text-center sm:py-16">
-      <h1 class="mb-3 text-3xl font-bold md:text-5xl">Contact Us</h1><p class="mx-auto max-w-2xl text-blue-100">Student Registration Form.</p></div></section>
+    <section class="bg-gradient-to-b from-[#0b2a5e] to-[#134b93] text-white">
+      <div class="mx-auto max-w-6xl px-4 py-12 text-center sm:py-16">
+        <h1 class="mb-3 text-3xl font-bold md:text-5xl">Contact Us</h1>
+        <p class="mx-auto max-w-2xl text-blue-100">Student Registration Form</p>
+      </div>
+    </section>
+
     <section class="mx-auto max-w-2xl px-4 py-12">
-     <p class="mb-6 rounded-xl bg-[#f8f3e8] p-4 text-sm text-slate-700">
-        This is a demonstration form. Please use <strong>fake data</strong> only. Information will not be sent or stored anywhere.
+      <p class="mb-6 rounded-xl bg-[#f8f3e8] p-4 text-sm text-slate-700">
+        This is a demonstration form. Please use <strong>fictional data</strong> only. Information will not be sent or stored anywhere.
       </p>
-      <div id="pesan" class="hidden" role="status" aria-live="polite"></div>
+
+      <div id="pesan" class="hidden" role="status" aria-live="polite" tabindex="-1"></div>
+
       <form id="form-daftar" novalidate class="space-y-2 rounded-2xl bg-white p-5 shadow-md sm:p-8">
+
         <div>
           <label for="nama" class="mb-1.5 block text-sm font-semibold">Full Name</label>
           <input id="nama" name="nama" type="text" autocomplete="off" placeholder="Example: John Doe" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base transition duration-200 focus:border-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25">
-          <p id="err-nama" class="mt-1 min-h-[1.25rem] text-sm text-red-600" role="alert"></p>
+          <p id="err-nama" class="mt-1 min-h-[1.25rem] text-sm text-red-600"></p>
         </div>
+
         <div>
-          <label for="nim" class="mb-1.5 block text-sm font-semibold">Student ID</label>
+          <label for="nim" class="mb-1.5 block text-sm font-semibold">Student ID (NIM)</label>
           <input id="nim" name="nim" type="text" inputmode="numeric" autocomplete="off" placeholder="Example: 2200123" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base transition duration-200 focus:border-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25">
-          <p id="err-nim" class="mt-1 min-h-[1.25rem] text-sm text-red-600" role="alert"></p>
+          <p id="err-nim" class="mt-1 min-h-[1.25rem] text-sm text-red-600"></p>
         </div>
+
         <div>
           <label for="email" class="mb-1.5 block text-sm font-semibold">Email Address</label>
           <input id="email" name="email" type="email" autocomplete="off" placeholder="example@email.com" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base transition duration-200 focus:border-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25">
-          <p id="err-email" class="mt-1 min-h-[1.25rem] text-sm text-red-600" role="alert"></p>
+          <p id="err-email" class="mt-1 min-h-[1.25rem] text-sm text-red-600"></p>
         </div>
+
         <div>
           <label for="fakultas" class="mb-1.5 block text-sm font-semibold">Faculty / Major</label>
-          <select id="fakultas" name="fakultas"
-                  class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base transition duration-200 focus:border-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25">
+          <select id="fakultas" name="fakultas" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base transition duration-200 focus:border-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25">
             <option value="">-- Select Faculty / Major --</option>
-            <option value="Teknologi Informasi">Informatics Engineering</option>
-            <option value="Sistem Informasi">Information System</option>
-            <option value="Informatika">Computer Science</option>
-            <option value="Manajemen">Management</option>
-            <option value="Akuntansi">Accounting</option>
-            <option value="Keperawatan">Nursing</option>
-            <option value="Pendidikan">Education</option>
+            <option value="Informatics Engineering">Informatics Engineering</option>
+            <option value="Information Systems">Information Systems</option>
+            <option value="Management">Management</option>
+            <option value="Accounting">Accounting</option>
+            <option value="Nursing">Nursing</option>
+            <option value="Education">Education</option>
           </select>
-          <p id="err-fakultas" class="mt-1 min-h-[1.25rem] text-sm text-red-600" role="alert"></p>
+          <p id="err-fakultas" class="mt-1 min-h-[1.25rem] text-sm text-red-600"></p>
         </div>
+
         <div>
           <label for="tgl" class="mb-1.5 block text-sm font-semibold">Date of Birth</label>
           <input id="tgl" name="tgl" type="date" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base transition duration-200 focus:border-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25">
-          <p id="err-tgl" class="mt-1 min-h-[1.25rem] text-sm text-red-600" role="alert"></p>
+          <p id="err-tgl" class="mt-1 min-h-[1.25rem] text-sm text-red-600"></p>
         </div>
-       <fieldset>
+
+        <fieldset>
           <legend class="mb-1.5 block text-sm font-semibold">Gender</legend>
-          <div class="flex gap-6 py-2">
-            <label class="flex cursor-pointer items-center gap-2">
-              <input type="radio" name="gender" value="Male" class="h-5 w-5 accent-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25">
-              Male
+          <div class="flex flex-wrap gap-3 py-1">
+            <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-xl border border-slate-300 px-4 py-2 transition hover:bg-[#f8f3e8] has-[:checked]:border-[#8a6410] has-[:checked]:bg-[#f8f3e8] has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-[#8a6410]/25">
+              <input type="radio" name="gender" value="Male" class="h-5 w-5 accent-[#8a6410]"> Male
             </label>
-            <label class="flex cursor-pointer items-center gap-2">
-              <input type="radio" name="gender" value="Female" class="h-5 w-5 accent-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25">
-              Female
+            <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-xl border border-slate-300 px-4 py-2 transition hover:bg-[#f8f3e8] has-[:checked]:border-[#8a6410] has-[:checked]:bg-[#f8f3e8] has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-[#8a6410]/25">
+              <input type="radio" name="gender" value="Female" class="h-5 w-5 accent-[#8a6410]"> Female
             </label>
           </div>
-          <p id="err-gender" class="mt-1 min-h-[1.25rem] text-sm text-red-600" role="alert"></p>
+          <p id="err-gender" class="mt-1 min-h-[1.25rem] text-sm text-red-600"></p>
         </fieldset>
+
         <div>
           <label for="alamat" class="mb-1.5 block text-sm font-semibold">Address</label>
           <textarea id="alamat" name="alamat" rows="3" placeholder="Fictitious address for demonstration" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base transition duration-200 focus:border-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25"></textarea>
-          <p id="err-alamat" class="mt-1 min-h-[1.25rem] text-sm text-red-600" role="alert"></p>
+          <p id="err-alamat" class="mt-1 min-h-[1.25rem] text-sm text-red-600"></p>
         </div>
+
         <div>
           <label for="telp" class="mb-1.5 block text-sm font-semibold">Phone Number</label>
           <input id="telp" name="telp" type="text" inputmode="numeric" autocomplete="off" placeholder="Example: 081234567890" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base transition duration-200 focus:border-[#8a6410] focus:outline-none focus:ring-4 focus:ring-[#8a6410]/25">
-          <p id="err-telp" class="mt-1 min-h-[1.25rem] text-sm text-red-600" role="alert"></p>
+          <p id="err-telp" class="mt-1 min-h-[1.25rem] text-sm text-red-600"></p>
         </div>
+
         <div class="flex flex-col gap-3 pt-4 sm:flex-row">
-          <button type="submit" class="w-full rounded-xl bg-[#0b2a5e] py-3.5 text-lg font-semibold text-white transition duration-200 hover:bg-[#08204a] active:scale-[.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8a6410]">Daftar</button>
-          <button type="reset" class="w-full rounded-xl bg-[#f9f4e9] py-3.5 text-lg text-slate-700 transition duration-200 hover:bg-[#f1e9d6] active:scale-[.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e] sm:w-40">Reset</button>
+          <button type="submit" class="min-h-12 w-full rounded-xl bg-[#0b2a5e] py-3.5 text-lg font-semibold text-white transition duration-200 hover:bg-[#08204a] active:scale-[.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8a6410]">Submit</button>
+          <button type="reset" class="min-h-12 w-full rounded-xl bg-[#f9f4e9] py-3.5 text-lg text-slate-700 transition duration-200 hover:bg-[#f1e9d6] active:scale-[.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b2a5e] sm:w-40">Reset</button>
         </div>
       </form>
     </section>
   </main>
 
-  <!-- FOOTER -->
+  <!-- ===================== FOOTER ===================== -->
   <footer class="bg-[#07111f] text-white">
     <div class="mx-auto max-w-[1400px] px-4 pb-10 pt-12 sm:px-6">
+
       <div class="flex flex-col items-start gap-5 border-b border-white/15 pb-8 sm:flex-row sm:items-center sm:gap-8">
         <img src="images/logo.e8d3dac1.webp" alt="" class="h-14 w-auto shrink-0 rounded">
         <div>
@@ -135,28 +178,108 @@
           <p class="text-slate-300">MNC Bank Tower, Jl. Kebon Sirih No. 21-27, Kb. Sirih, Kec. Menteng, Jakarta Pusat, DKI Jakarta 10340</p>
         </div>
       </div>
-      <div class="grid grid-cols-1 gap-10 py-10 sm:grid-cols-2 lg:grid-cols-4"><div><h2 class="mb-6 text-lg font-bold">Individu</h2><ul class="space-y-4 text-[15px] text-slate-200"><li><a href="https://mncbank.co.id/individu/simpanan" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Simpanan</a></li><li><a href="https://mncbank.co.id/individu/kartu-kredit" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Kartu Kredit</a></li><li><a href="https://mncbank.co.id/individu/pinjaman" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Pinjaman</a></li></ul></div><div><h2 class="mb-6 text-lg font-bold">Tentang MNC Bank</h2><ul class="space-y-4 text-[15px] text-slate-200"><li><a href="index.html#tentang" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Tentang Kami</a></li><li><a href="index.html#berita" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Berita &amp; Pengumuman</a></li><li><a href="index.html#kontak" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Kontak Kami</a></li><li><a href="https://mncgroup.com/" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">MNC Group</a></li></ul></div><div><h2 class="mb-6 text-lg font-bold">Halaman Proyek</h2><ul class="space-y-4 text-[15px] text-slate-200"><li><a href="biodata.html" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Biodata</a></li><li><a href="contact_us.html" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Contact Us</a></li><li><a href="posts.html" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Posts</a></li><li><a href="freepage.html" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Free Page</a></li></ul></div><div><h2 class="mb-6 text-lg font-bold">Tautan Kampus</h2><ul class="space-y-4 text-[15px] text-slate-200"><li><a href="https://fti.unai.edu/" target="_blank" rel="noopener" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">FTI UNAI</a></li><li><a href="https://www.unai.edu/" target="_blank" rel="noopener" class="hover:text-[#e0a82e] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">UNAI Website</a></li></ul></div></div>
-      <div class="border-t border-white/15 pt-8 text-sm leading-relaxed text-slate-400">
-        <p>Copyright © Hak Cipta 2026</p>
-        <p>PT. Bank MNC Internasional Tbk. Berizin dan Diawasi oleh Otoritas Jasa Keuangan serta merupakan peserta penjaminan lembaga penjamin simpanan.</p>
-        <p class="mt-2 text-xs">Halaman ini adalah proyek latihan kuliah, bukan situs resmi.</p>
+
+      <div class="grid grid-cols-1 gap-10 py-10 sm:grid-cols-2 lg:grid-cols-5">
+        <div>
+          <h2 class="mb-6 text-lg font-bold">Individu</h2>
+          <ul class="space-y-4 text-[15px] text-slate-200">
+            <li><a href="https://mncbank.co.id/individu/simpanan" class="transition hover:text-[#e0a82e] hover:underline">Simpanan</a></li>
+            <li><a href="https://mncbank.co.id/individu/kartu-kredit" class="transition hover:text-[#e0a82e] hover:underline">Kartu Kredit</a></li>
+            <li><a href="https://mncbank.co.id/individu/pinjaman" class="transition hover:text-[#e0a82e] hover:underline">Pinjaman</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Bancassurance</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Safe Deposit Box (SDB)</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Treasury &amp; International Banking</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mb-6 text-lg font-bold">Bisnis</h2>
+          <ul class="space-y-4 text-[15px] text-slate-200">
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Simpanan</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Kartu Kredit</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Pinjaman</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Treasury &amp; International Banking</a></li>
+          </ul>
+          <h2 class="mb-6 mt-8 text-lg font-bold">Layanan Digital</h2>
+          <ul class="space-y-4 text-[15px] text-slate-200">
+            <li><a href="index.html#motionbank" class="transition hover:text-[#e0a82e] hover:underline">Individu</a></li>
+            <li><a href="index.html#motionbank" class="transition hover:text-[#e0a82e] hover:underline">Bisnis</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Video Tutorial</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mb-6 text-lg font-bold">Tentang MNC Bank</h2>
+          <ul class="space-y-4 text-[15px] text-slate-200">
+            <li><a href="index.html#tentang" class="transition hover:text-[#e0a82e] hover:underline">Tentang Kami</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Lingkungan, Sosial, dan Tata Kelola</a></li>
+            <li><a href="index.html#berita" class="transition hover:text-[#e0a82e] hover:underline">Berita &amp; Pengumuman</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Karir MNC Bank</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Aktivitas Bisnis</a></li>
+            <li><a href="contact_us.html" class="transition hover:text-[#e0a82e] hover:underline">Kontak Kami</a></li>
+            <li><a href="https://mncgroup.com/" class="transition hover:text-[#e0a82e] hover:underline">MNC Group</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mb-6 text-lg font-bold">Hubungan Investor</h2>
+          <ul class="space-y-4 text-[15px] text-slate-200">
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Informasi Investor</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Laporan Tahunan</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Laporan Keuangan</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Ikhtisar Keuangan</a></li>
+            <li><a href="https://mncbank.co.id/" class="transition hover:text-[#e0a82e] hover:underline">Lembaga Penunjang</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mb-6 text-xl font-bold">Download MotionBank</h2>
+          <img src="images/motionbank-qr.1238c31f.png" alt="" class="mb-6 h-24 w-24 rounded bg-white object-cover">
+          <div class="mb-8 flex flex-col items-start gap-3">
+            <a href="https://play.google.com/store/apps/details?id=com.mnc.mbanking" class="rounded"><img src="images/google-play.webp" alt="Dapatkan di Google Play" class="h-10 w-auto"></a>
+            <a href="https://apps.apple.com/id/app/motionbank/id1506555741" class="rounded"><img src="images/app-store.webp" alt="Unduh di App Store" class="h-10 w-auto"></a>
+          </div>
+          <h2 class="mb-5 text-xl font-bold">Social Media</h2>
+          <ul class="mb-8 flex items-center gap-5">
+            <li><a href="https://www.instagram.com/officialmncbank/" aria-label="Instagram MNC Bank" class="block rounded opacity-80 transition hover:-translate-y-0.5 hover:opacity-100"><img src="images/instagram-fill.82520480.svg" alt="" class="h-6 w-6 brightness-0 invert"></a></li>
+            <li><a href="https://www.facebook.com/mncbankcoid" aria-label="Facebook MNC Bank" class="block rounded opacity-80 transition hover:-translate-y-0.5 hover:opacity-100"><img src="images/facebook-circle-fill.be3bf802.svg" alt="" class="h-6 w-6 brightness-0 invert"></a></li>
+            <li><a href="https://www.linkedin.com/company/pt-bank-mnc-international-tbk-mnc-bank/" aria-label="LinkedIn MNC Bank" class="block rounded opacity-80 transition hover:-translate-y-0.5 hover:opacity-100"><img src="images/linkedin-box-fill.4f3c6c90.svg" alt="" class="h-6 w-6 brightness-0 invert"></a></li>
+            <li><a href="https://x.com/mncbank" aria-label="X MNC Bank" class="block rounded opacity-80 transition hover:-translate-y-0.5 hover:opacity-100"><img src="images/twitter-x-fill.f6b8d43e.svg" alt="" class="h-6 w-6 brightness-0 invert"></a></li>
+            <li><a href="https://www.youtube.com/@officialmncbank" aria-label="YouTube MNC Bank" class="block rounded text-white opacity-80 transition hover:-translate-y-0.5 hover:opacity-100"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.27 5 12 5 12 5s-6.27 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2C2 8.78 2 12 2 12s0 3.22.4 4.8a2.5 2.5 0 0 0 1.76 1.77C5.73 19 12 19 12 19s6.27 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77C22 15.22 22 12 22 12s0-3.22-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></svg></a></li>
+          </ul>
+          <div class="flex items-center gap-3">
+            <span class="font-medium">Member Of</span>
+            <a href="https://mncgroup.com/" class="rounded"><img src="images/mnc-group-logo.936dde9e.webp" alt="MNC Group" class="h-10 w-auto"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-white/15 pt-8 text-sm">
+        <span class="font-semibold">Halaman Proyek:</span>
+        <a href="index.html" class="underline transition hover:text-[#e0a82e]">Beranda</a>
+        <a href="biodata.html" class="underline transition hover:text-[#e0a82e]">Biodata</a>
+        <a href="contact_us.html" class="underline transition hover:text-[#e0a82e]">Contact Us</a>
+        <a href="posts.html" class="underline transition hover:text-[#e0a82e]">Posts</a>
+        <a href="freepage.html" class="underline transition hover:text-[#e0a82e]">Free Page</a>
+      </div>
+      <div class="mb-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+        <span class="font-semibold">Tautan Kampus:</span>
+        <a href="https://fti.unai.edu/" target="_blank" rel="noopener" class="underline transition hover:text-[#e0a82e]">FTI UNAI</a>
+        <a href="https://www.unai.edu/" target="_blank" rel="noopener" class="underline transition hover:text-[#e0a82e]">UNAI Website</a>
+      </div>
+
+      <div class="flex flex-col gap-4 border-t border-white/15 pt-8 md:flex-row md:items-end md:justify-between">
+        <div class="max-w-xl text-sm leading-relaxed text-slate-400">
+          <p>Copyright © Hak Cipta 2026</p>
+          <p>PT. Bank MNC Internasional Tbk. Berizin dan Diawasi oleh Otoritas Jasa Keuangan serta merupakan peserta penjaminan lembaga penjamin simpanan.</p>
+          <p class="mt-2 text-xs">Halaman ini adalah proyek latihan kuliah, bukan situs resmi.</p>
+        </div>
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a href="https://mncbank.co.id/sitemap" class="underline transition hover:text-[#e0a82e]">Sitemap</a></li>
+          <li><a href="https://mncbank.co.id/kebijakan-privasi" class="underline transition hover:text-[#e0a82e]">Kebijakan Privasi</a></li>
+          <li><a href="https://mncbank.co.id/syarat-ketentuan" class="underline transition hover:text-[#e0a82e]">Syarat &amp; Ketentuan</a></li>
+        </ul>
       </div>
     </div>
   </footer>
 
   <script>
-    // Menu mobile
-    const btnMenu = document.getElementById('btn-menu');
-    const menuMobile = document.getElementById('menu-mobile');
-    btnMenu.addEventListener('click', () => {
-      const buka = menuMobile.classList.toggle('hidden') === false;
-      btnMenu.setAttribute('aria-expanded', buka);
-    });
-    menuMobile.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      menuMobile.classList.add('hidden');
-      btnMenu.setAttribute('aria-expanded', 'false');
-    }));
-    // Validasi formulir
     const form = document.getElementById('form-daftar');
     const pesan = document.getElementById('pesan');
     const ids = ['nama', 'nim', 'email', 'fakultas', 'tgl', 'alamat', 'telp'];
@@ -164,7 +287,7 @@
     function setErr(id, m) {
       document.getElementById('err-' + id).textContent = m;
       const el = document.getElementById(id);
-      if (el && id !== 'gender') {
+      if (el) {
         el.classList.toggle('border-red-500', !!m);
         el.classList.toggle('border-slate-300', !m);
       }
@@ -176,18 +299,28 @@
       const v = id => document.getElementById(id).value.trim();
       const gagal = (id, m) => { setErr(id, m); ok = false; if (!pertama) pertama = id; };
       bersihkan();
-      if (!v('nama')) gagal('nama', 'Nama lengkap wajib diisi.');
-      if (!v('nim')) gagal('nim', 'NIM wajib diisi.');
-      if (!v('email')) gagal('email', 'Email wajib diisi.');
-      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('email'))) gagal('email', 'Format email tidak valid (contoh: nama@domain.com).');
-      if (!v('fakultas')) gagal('fakultas', 'Pilih fakultas / jurusan.');
-      if (!v('tgl')) gagal('tgl', 'Tanggal lahir wajib diisi.');
-      else if (new Date(v('tgl')) > new Date()) gagal('tgl', 'Tanggal lahir tidak boleh di masa depan.');
-      if (!form.querySelector('input[name="gender"]:checked')) gagal('gender', 'Pilih jenis kelamin.');
-      if (!v('alamat')) gagal('alamat', 'Alamat wajib diisi.');
-      if (!v('telp')) gagal('telp', 'Nomor telepon wajib diisi.');
-      else if (!/^\d+$/.test(v('telp'))) gagal('telp', 'Nomor telepon hanya boleh berisi angka.');
-      else if (v('telp').length < 10) gagal('telp', 'Nomor telepon minimal 10 digit.');
+
+      if (!v('nama')) gagal('nama', 'Full name is required.');
+
+      if (!v('nim')) gagal('nim', 'Student ID (NIM) is required.');
+      else if (!/^\d+$/.test(v('nim'))) gagal('nim', 'Student ID must contain numbers only.');
+
+      if (!v('email')) gagal('email', 'Email address is required.');
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('email'))) gagal('email', 'Invalid email format (example: name@domain.com).');
+
+      if (!v('fakultas')) gagal('fakultas', 'Please select a faculty / major.');
+
+      if (!v('tgl')) gagal('tgl', 'Date of birth is required.');
+      else if (new Date(v('tgl')) > new Date()) gagal('tgl', 'Date of birth cannot be in the future.');
+
+      if (!form.querySelector('input[name="gender"]:checked')) gagal('gender', 'Please select a gender.');
+
+      if (!v('alamat')) gagal('alamat', 'Address is required.');
+
+      if (!v('telp')) gagal('telp', 'Phone number is required.');
+      else if (!/^\d+$/.test(v('telp'))) gagal('telp', 'Phone number must contain numbers only.');
+      else if (v('telp').length < 10) gagal('telp', 'Phone number must be at least 10 digits.');
+
       if (pertama) {
         const t = pertama === 'gender' ? form.querySelector('input[name="gender"]') : document.getElementById(pertama);
         t.focus();
@@ -198,20 +331,25 @@
     form.addEventListener('submit', e => {
       e.preventDefault();
       pesan.className = 'hidden';
+
       if (!validasi()) {
-        pesan.textContent = 'Formulir belum benar. Periksa kolom yang ditandai merah.';
+        pesan.textContent = 'The form is incomplete. Please check the fields marked in red.';
         pesan.className = 'mb-4 rounded-xl border border-red-200 bg-red-50 p-4 text-red-700';
         return;
       }
-      pesan.textContent = 'Validasi berhasil—ini formulir demonstrasi. Tidak ada data yang dikirim atau disimpan.';
-      pesan.className = 'mb-4 rounded-xl border border-green-200 bg-green-50 p-4 font-medium text-green-700';
+
+      // 1) kosongkan form DULU (event 'reset' menyembunyikan pesan)
       form.reset();
-      bersihkan();
+      // 2) BARU tampilkan pesan sukses
+      pesan.textContent = 'Validation successful—this is a demonstration form.';
+      pesan.className = 'mb-4 rounded-xl border border-green-200 bg-green-50 p-4 font-medium text-green-700';
       pesan.scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
+
     form.addEventListener('reset', () => { bersihkan(); pesan.className = 'hidden'; });
+
     document.getElementById('telp').addEventListener('input', e => {
-      setErr('telp', /\D/.test(e.target.value) ? 'Hanya angka yang diperbolehkan.' : '');
+      setErr('telp', /\D/.test(e.target.value) ? 'Only numbers are allowed.' : '');
     });
     ['nama', 'nim', 'email', 'fakultas', 'tgl', 'alamat'].forEach(id =>
       document.getElementById(id).addEventListener('input', () => setErr(id, '')));

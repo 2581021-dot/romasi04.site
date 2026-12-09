@@ -52,10 +52,96 @@
       .teks-masuk, .teks-masuk-lambat { animation: none; }
     }
 
-        @media (min-width: 1280px) and (max-width: 1700px) {
-      html { zoom: 0.8; }
+    /* Jangan mengecilkan seluruh halaman pada layar laptop/desktop.
+       Biarkan browser menampilkan ukuran asli dan gunakan breakpoint responsif. */
+
+    /* ===== PENYESUAIAN DESKTOP AGAR PROPORSI MENDEKATI WEBSITE ASLI ===== */
+    @media (min-width: 1024px) {
+      /* Header lebih terpusat dan tidak terlalu melebar */
+      header > div:first-of-type {
+        max-width: 1560px !important;
+        height: 88px !important;
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+      header > div:first-of-type > a img {
+        height: 42px !important;
+        width: auto !important;
+      }
+
+      /* Tinggi hero disesuaikan dari 820px menjadi sekitar 690px */
+      #beranda > .relative.mx-auto.grid {
+        max-width: 1560px !important;
+        min-height: 690px !important;
+        grid-template-columns: minmax(0, 1fr) 250px !important;
+        align-items: center !important;
+        gap: 48px !important;
+        padding: 48px 24px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+
+      /* Judul dan label dibuat lebih seimbang */
+      #beranda #pill {
+        font-size: 23px !important;
+        padding: 8px 26px !important;
+        margin-bottom: 18px !important;
+      }
+      #beranda h1 {
+        max-width: 650px !important;
+        font-size: 42px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 42px !important;
+      }
+
+      /* Carousel tidak terlalu besar */
+      #carousel {
+        max-width: 370px !important;
+        padding: 20px 18px 14px !important;
+        border-radius: 22px !important;
+      }
+      #stage {
+        height: 245px !important;
+      }
+      #dots {
+        margin-top: 20px !important;
+      }
+
+      /* Menu produk di kanan lebih ringkas */
+      #menu-produk {
+        gap: 16px !important;
+      }
+      #menu-produk button {
+        min-height: 94px !important;
+        padding: 16px 18px !important;
+        gap: 12px !important;
+        font-size: 18px !important;
+        line-height: 1.35 !important;
+        border-radius: 18px !important;
+      }
+      #menu-produk button span {
+        width: 36px !important;
+        height: 36px !important;
+      }
     }
-  </style>
+
+    /* Layar laptop yang lebih kecil: biarkan konten turun secara wajar */
+    @media (min-width: 1024px) and (max-width: 1279px) {
+      #beranda > .relative.mx-auto.grid {
+        grid-template-columns: minmax(0, 1fr) 225px !important;
+        gap: 28px !important;
+        padding-left: 28px !important;
+        padding-right: 28px !important;
+        min-height: 650px !important;
+      }
+      #beranda h1 { font-size: 36px !important; }
+      #carousel { max-width: 340px !important; }
+      #stage { height: 225px !important; }
+      #menu-produk button { font-size: 16px !important; min-height: 84px !important; }
+    }
+
   </style>
 </head>
 <body class="bg-white font-['Poppins',sans-serif] text-slate-800 antialiased">
@@ -133,7 +219,7 @@
       <div id="hero-bg" class="absolute inset-0 bg-cover bg-center transition-opacity duration-500 motion-reduce:transition-none" aria-hidden="true"></div>
       <div class="absolute inset-0 bg-black/30 bg-gradient-to-r from-black/65 via-black/35 to-black/10" aria-hidden="true"></div>
 
-      <div class="relative mx-auto grid max-w-[1500px] items-center gap-10 px-4 py-12 sm:px-6 lg:min-h-[820px] lg:grid-cols-[minmax(0,1fr)_250px] lg:py-16 lg:pr-[78px] xl:px-0 xl:pr-[78px]">
+      <div class="relative mx-auto grid max-w-[1640px] items-center gap-10 px-4 py-12 sm:px-6 lg:min-h-[820px] lg:grid-cols-[minmax(0,1fr)_250px] lg:py-16 lg:pr-[78px] xl:px-0 xl:pr-[78px]">
 
         <div>
           <div data-reveal>
